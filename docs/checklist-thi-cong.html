@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+<title>Checklist Giám sát Thi công &amp; Nghiệm thu — Nhà Mới 2027</title>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<style>
+  :root { --ink:#1f2328; --muted:#5d6670; --bg:#f5f4f0; --card:#ffffff; --line:#dfe3e8;
+    --accent:#23506b; --soft:#edf3f7; --warn:#fff8e6; }
+  * { box-sizing:border-box; }
+  html, body { margin:0; padding:0; background:var(--bg); color:var(--ink);
+    font-family:"Segoe UI",system-ui,-apple-system,Arial,sans-serif; line-height:1.6; }
+  .topbar { position:sticky; top:0; z-index:20; background:rgba(255,255,255,0.96);
+    backdrop-filter:blur(8px); border-bottom:1px solid var(--line); padding:8px 14px; }
+  .topbar-inner { max-width:1020px; margin:0 auto; display:flex; align-items:center;
+    gap:8px; flex-wrap:wrap; justify-content:space-between; }
+  .nav-group { display:flex; align-items:center; gap:6px; flex-wrap:wrap; }
+  .nav-group a, .print-btn { font:inherit; font-size:12.5px; font-weight:500; text-decoration:none;
+    color:var(--ink); background:#fff; border:1px solid var(--line); border-radius:8px;
+    padding:5px 10px; cursor:pointer; transition:border-color .15s,background .15s,color .15s; }
+  .nav-group a:hover, .print-btn:hover { border-color:var(--accent); color:var(--accent); }
+  .nav-group a.primary { background:var(--accent); color:#fff; border-color:var(--accent); font-weight:600; }
+  .nav-group a.mep-go { background:#e8f4fa; color:#0d4766; border-color:#b5d7ea; font-weight:600; }
+  .nav-group a.on { background:#1f2328; color:#fff; border-color:#1f2328; }
+  main { max-width:1020px; margin:16px auto 40px; padding:0 12px; }
+  article { background:var(--card); border:1px solid var(--line); border-radius:14px;
+    padding:24px 28px; box-shadow:0 2px 12px rgba(0,0,0,0.04); }
+  h1 { margin:0 0 12px; font-size:24px; line-height:1.25; color:#132a3a; }
+  h2 { margin:26px 0 10px; font-size:18px; color:var(--accent); padding-top:10px;
+    border-top:1px solid #eef1f4; scroll-margin-top:68px; }
+  h3 { margin:18px 0 8px; font-size:15.5px; color:#2b3640; }
+  p { margin:8px 0 12px; }
+  a { color:#1b5c85; }
+  code { font-family:Consolas,"Courier New",monospace; font-size:0.9em; background:#f2f4f7;
+    padding:1px 5px; border-radius:5px; color:#0f3850; }
+  blockquote { margin:12px 0 16px; padding:10px 14px; background:var(--soft);
+    border-left:4px solid var(--accent); border-radius:0 8px 8px 0; font-size:14px; }
+  blockquote p { margin:0; }
+  hr { border:0; border-top:1px solid var(--line); margin:20px 0; }
+  ul, ol { margin:8px 0 14px; padding-left:22px; }
+  li { margin:5px 0; }
+  .toc { display:flex; flex-wrap:wrap; align-items:center; gap:6px; margin:12px 0 18px;
+    padding:10px 12px; background:#f8fafb; border:1px solid var(--line); border-radius:10px; }
+  .toc span { font-size:12px; font-weight:600; color:var(--muted); margin-right:4px; }
+  .toc a { font-size:12px; text-decoration:none; background:#fff; border:1px solid var(--line);
+    color:var(--ink); padding:3px 9px; border-radius:999px; }
+  .toc a:hover { border-color:var(--accent); color:var(--accent); }
+  .table-wrap { overflow-x:auto; margin:12px 0 18px; border:1px solid var(--line); border-radius:10px; }
+  table { width:100%; border-collapse:collapse; font-size:13.5px; min-width:560px; }
+  th, td { padding:8px 10px; border-bottom:1px solid #eceff3; vertical-align:top; }
+  th { background:#f3f6f9; color:#1f2f3d; font-weight:600; }
+  tr:last-child td { border-bottom:0; }
+  .diagram { margin:14px 0 18px; padding:14px; background:#f8fbfd; border:1px solid #d5e4ee;
+    border-radius:12px; }
+  .diag-spine { display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin-bottom:10px; }
+  .diag-node { padding:8px 12px; border-radius:9px; font-size:12.5px; font-weight:600;
+    background:#fff; border:1.5px solid var(--accent); color:#132a3a; line-height:1.35; }
+  .diag-root { background:#eef5fa; }
+  .diag-hub { background:var(--accent); color:#fff; flex:1 1 240px; }
+  .diag-arrow { font-weight:700; color:var(--accent); font-size:16px; }
+  .diag-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:8px; }
+  .diag-branch { background:#fff; border:1px solid #c9dce8; border-left:4px solid #1e88e5;
+    border-radius:8px; padding:7px 10px; font-size:12.5px; line-height:1.4; }
+  .diag-always { border-left-color:#d32f2f; background:#fff8f8; }
+  .diag-drain-row { margin-top:10px; padding-top:10px; border-top:1px dashed #b9cfe0;
+    display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:8px; }
+  .diag-cond { background:#eefaf9; border:1px solid #a8dcd7; border-left:4px solid #00acc1;
+    border-radius:8px; padding:8px 10px; font-size:12.5px; }
+  .diag-drain { background:#f0f8f1; border:1px solid #b5dbb9; border-left:4px solid #2e7d32;
+    border-radius:8px; padding:8px 10px; font-size:12.5px; font-weight:600; }
+  .chk-bar { display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap;
+    margin:12px 0 18px; padding:12px 14px; background:var(--soft); border:1px solid #c8dae6; border-radius:10px; }
+  .chk-bar b { font-size:13.5px; }
+  .chk-bar span { font-size:13px; color:var(--accent); font-weight:600; }
+  .chk-track { width:220px; max-width:100%; height:7px; background:#d8e3ec; border-radius:999px; margin-top:6px; overflow:hidden; }
+  #chk-fill { height:100%; width:0%; background:#2e7d32; transition:width .2s; }
+  #chk-reset { font:inherit; font-size:12px; padding:5px 10px; border-radius:8px; border:1px solid var(--line);
+    background:#fff; cursor:pointer; color:var(--muted); }
+  #chk-reset:hover { border-color:var(--accent); color:var(--accent); }
+  .chk-li { list-style:none; margin-left:-18px; }
+  .chk { display:flex; align-items:flex-start; gap:8px; cursor:pointer; padding:2px 0; }
+  .chk input { width:17px; height:17px; margin-top:3px; flex:0 0 auto; accent-color:var(--accent); cursor:pointer; }
+  .chk input:checked + span { color:#4b5563; text-decoration:line-through; }
+  footer.doc-foot { margin-top:16px; text-align:center; font-size:12px; color:var(--muted); }
+  @media (max-width:640px) {
+    article { padding:16px 14px; border-radius:10px; }
+    h1 { font-size:19px; } h2 { font-size:16px; }
+    .nav-group a, .print-btn { font-size:11.5px; padding:4px 8px; }
+  }
+  article { user-select:none; -webkit-user-select:none; }
+  @media print { body { display:none !important; } }
+  html.in-drawer .topbar { display:none; }
+  html.in-drawer main { margin-top:10px; }
+  .nav-group { flex-wrap:nowrap; overflow-x:auto; -webkit-overflow-scrolling:touch; max-width:100%; }
+  .nav-group a { white-space:nowrap; flex:0 0 auto; }
+  #to-top { position:fixed; right:16px; bottom:16px; z-index:30; opacity:0; pointer-events:none; font:inherit; font-size:12px; font-weight:600; padding:8px 12px; border-radius:999px; border:1px solid var(--accent); background:var(--accent); color:#fff; cursor:pointer; box-shadow:0 4px 14px rgba(0,0,0,0.2); transition:opacity .2s, transform .2s; transform:translateY(8px); }
+  #to-top.show { opacity:1; pointer-events:auto; transform:translateY(0); }
+</style>
+<script>if(window.self!==window.top)document.documentElement.classList.add("in-drawer");</script>
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <nav class="nav-group" aria-label="Quay lại 3D và chuyển tài liệu">
+      <a href="../index.html" class="primary">← Mô hình 3D</a>
+      
+      <a href="ban-ve-2d.html">📐 Bản vẽ 2D</a><a href="dien-nuoc-may-lanh.html">⚡ Điện &amp; Lạnh</a><a href="dac-ta-thiet-ke.html">🏠 Công năng</a><a href="checklist-thi-cong.html" class="on">✅ Checklist</a><a href="vat-lieu-thiet-bi.html">🛠️ Vật liệu</a>
+    </nav>
+    
+  </div>
+</header>
+<main>
+  <article>
+    <div id="chk-bar" class="chk-bar"><div><b>Tiến độ kiểm tra thực tế:</b> <span id="chk-stat">0 / 0 hạng mục</span><div class="chk-track"><div id="chk-fill"></div></div></div><button type="button" id="chk-reset">Đặt lại dấu tích</button></div>
+    <nav class="toc" aria-label="Mục lục nhanh"><span>Mục lục:</span><a href="#phần-1-trước-khởi-công-hợp-đồng-thầu">Phần 1 — Trước khởi công &amp; Hợp đồng thầu</a><a href="#phần-2-móng-nâng-cốt-nền-kết-cấu-thô">Phần 2 — Móng, Nâng cốt nền &amp; Kết cấu thô</a><a href="#phần-3-me-âm-tường-đầu-chờ-thiết-bị-kiểm-tra-trước-khi-tô-trát-đối-chiếu-sơ-đồ-điện-nước-máy-lạnh">Phần 3 — M&amp;E Âm tường &amp; Đầu chờ Thiết bị (Kiểm tra trước khi tô trát — đối chiếu Sơ đồ Điện, Nước &amp; Máy lạnh)</a><a href="#phần-4-chống-thấm-cán-nền-phẳng-cửa-trần-nano">Phần 4 — Chống thấm, Cán nền phẳng, Cửa &amp; Trần Nano</a><a href="#phần-5-nội-thất-thiết-bị-bàn-giao-hoàn-công">Phần 5 — Nội thất, Thiết bị &amp; Bàn giao Hoàn công</a></nav>
+    <h1 id="checklist-giám-sát-thi-công-nghiệm-thu-my-dream-home-2027">Checklist Giám sát Thi công &amp; Nghiệm thu — My Dream Home 2027</h1>
+<blockquote><p><strong>Hướng dẫn dùng nhanh:</strong> Bấm trực tiếp từng ô vuông để đánh dấu kiểm tra kỹ thuật tại công trình — tiến độ tự lưu trên trình duyệt của thiết bị đang xem.</p></blockquote>
+<hr>
+<h2 id="phần-1-trước-khởi-công-hợp-đồng-thầu">Phần 1 — Trước khởi công &amp; Hợp đồng thầu</h2>
+<ul>
+<li class="chk-li"><label class="chk"><input type="checkbox" data-chk-id="checklist-thi-cong_0"><span>Cắm mốc cố định ranh đất, cao độ ranh sân trước và ranh tường bao phía sau.</span></label></li>
+<li class="chk-li"><label class="chk"><input type="checkbox" data-chk-id="checklist-thi-cong_1"><span>Xác định bằng biên bản <strong>cao độ cốt nền <code>±0,00</code></strong> cao hơn đỉnh triều cường địa phương và thống nhất độ dốc thoát nước sân trước.</span></label></li>
+<li class="chk-li"><label class="chk"><input type="checkbox" data-chk-id="checklist-thi-cong_2"><span>Kiểm tra hợp đồng ghi rõ:</span></label><ul>
+<li class="chk-li"><label class="chk"><input type="checkbox" data-chk-id="checklist-thi-cong_3"><span>Thép, xi măng, dây điện, ống cấp thoát nước đúng hãng &amp; tiết diện.</span></label></li>
+<li class="chk-li"><label class="chk"><input type="checkbox" data-chk-id="checklist-thi-cong_4"><span>Nội thất gỗ dùng <strong>MDF lõi xanh chống ẩm chuẩn E1/E0 hoặc Plywood</strong>; thùng tủ dưới dùng <strong>nhựa đặc / gỗ chịu nước</strong>; phụ kiện <strong>Hafele / Grob / Garis</strong>; <strong>KHÔNG làm cánh kính / mặt kính</strong>.</span></label></li>
+<li class="chk-li"><label class="chk"><input type="checkbox" data-chk-id="checklist-thi-cong_5"><span>Thỏa thuận rõ phần <strong>tận dụng gạch vỡ sạch san nền và tôn/xà gồ cũ</strong> (nếu có) sau phá dỡ.</span></label></li>
+</ul></li>
+<li class="chk-li"><label class="chk"><input type="checkbox" data-chk-id="checklist-thi-cong_6"><span>Đã thực hiện <strong>xử lý diệt mối nền móng đợt 1</strong> sau khi phá dỡ, trước khi đổ giằng móng.</span></label></li>
+</ul>
+<hr>
+<h2 id="phần-2-móng-nâng-cốt-nền-kết-cấu-thô">Phần 2 — Móng, Nâng cốt nền &amp; Kết cấu thô</h2>
+<ul>
+<li class="chk-li"><label class="chk"><input type="checkbox" data-chk-id="checklist-thi-cong_7"><span>Kiểm tra mật độ <strong>cừ tràm</strong> (~25 cây/m²) hoặc nhật ký/chiều sâu <strong>ép cọc BTCT</strong> (nếu chọn ép cọc).</span></label></li>
+<li class="chk-li"><label class="chk"><input type="checkbox" data-chk-id="checklist-thi-cong_8"><span>Kiểm tra thép giằng móng băng <strong>liên kết liên tục toàn bộ chiều ngang nhà thành 1 hệ thống nhất</strong> chống lún lệch.</span></label></li>
+<li class="chk-li"><label class="chk"><input type="checkbox" data-chk-id="checklist-thi-cong_9"><span>Đầm kỹ lớp xà bần gạch sạch tận dụng + cát san nền trước khi đổ bê tông nền trệt.</span></label></li>
+<li class="chk-li"><label class="chk"><input type="checkbox" data-chk-id="checklist-thi-cong_10"><span>Kiểm tra vị trí mở ô <strong>Sân trong <code>2,05 × 2,90 m</code></strong> (<code>5,95 m²</code>) giữa PN 2 và PN 3 đúng kích thước <em>(trừ PA 4 không có sân trong)</em>, đúng thành gờ cao chống nước tràn vào phòng ngủ.</span></label></li>
+<li class="chk-li"><label class="chk"><input type="checkbox" data-chk-id="checklist-thi-cong_11"><span>Kiểm tra kích thước ô <strong>cửa sổ Bếp + Ăn (<code>1,40 × 1,35 m</code>, bậu <code>1,00 m</code>)</strong> dịch gọn về phía chậu rửa (<code>y = 8,60..10,00 m</code>; PA 2 <code>1,85 × 1,35 m</code>) để chừa tường đặc phía Nam lắp <strong>tủ bếp trên kịch trần &amp; máy hút mùi âm</strong>.</span></label></li>
+<li class="chk-li"><label class="chk"><input type="checkbox" data-chk-id="checklist-thi-cong_12"><span>Kiểm tra mái bằng (BTCT hoặc hệ kèo thép mái giấu tôn lạnh PU): đủ độ dốc thoát nước về phễu thu, <strong>gờ tường parapet (<code>0,50 m</code>)</strong> thi công chắc chắn và chống thấm chân tường gờ mái <em>(không khoan lỗ sàn mái để đưa cục nóng lên mái — toàn bộ ống đồng đi âm trần ra 2 hộp lam ngoài nhà)</em>.</span></label></li>
+<li class="chk-li"><label class="chk"><input type="checkbox" data-chk-id="checklist-thi-cong_13"><span>Đã bắn sẵn <strong>2 vị trí ty/móc thép chịu lực xuyên bê tông/xà gồ cho quạt trần Mr. Vũ</strong> tại <strong>Phòng khách &amp; Bàn ăn</strong> <em>(3 phòng ngủ KHÔNG lắp quạt trần)</em> trước khi đóng trần nhựa nano.</span></label></li>
+</ul>
+<hr>
+<h2 id="phần-3-me-âm-tường-đầu-chờ-thiết-bị-kiểm-tra-trước-khi-tô-trát-đối-chiếu-sơ-đồ-điện-nước-máy-lạnh">Phần 3 — M&amp;E Âm tường &amp; Đầu chờ Thiết bị <em>(Kiểm tra trước khi tô trát — đối chiếu <a href="dien-nuoc-may-lanh.html">Sơ đồ Điện, Nước &amp;amp; Máy lạnh</a>)</em></h2>
+<ul>
+<li class="chk-li"><label class="chk"><input type="checkbox" data-chk-id="checklist-thi-cong_14"><span><strong>BẮT BUỘC: Chụp ảnh đầy đủ 4 bức tường từng phòng + quay video lộ trình toàn bộ ống điện, ống nước, ống đồng trước khi tô trát tường và đóng trần</strong> (lưu vào thư mục dự án để sau này khoan treo đồ không trúng ống).</span></label></li>
+<li class="chk-li"><label class="chk"><input type="checkbox" data-chk-id="checklist-thi-cong_15"><span><strong>Lọc nước tổng:</strong> Có vị trí đặt cột lọc gọn tại góc khoang xe máy bên Trái sân trước (<code>y = 4,10 m</code>), đủ <strong>ổ cắm đôi IP55 + đường cấp tổng + van bypass 3 ngả + ống thoát sục rửa</strong>.</span></label></li>
+<li class="chk-li"><label class="chk"><input type="checkbox" data-chk-id="checklist-thi-cong_16"><span><strong>Robot Roborock tự giặt giẻ:</strong> Đã đi sẵn <strong>ổ cắm 16A + cấp nước sạch + thoát nước thải có bẫy U</strong> tại <strong>hốc âm chân tủ cạnh tủ lạnh tường Bắc Bếp</strong> (<code>PA 1/2/3</code>) hoặc <strong>hốc tủ sảnh đệm hành lang</strong> sát trục <code>WC chung</code> (<code>PA 4</code>), giữ trọn hành lang <code>1,10 m</code> thông thoáng.</span></label></li>
+<li class="chk-li"><label class="chk"><input type="checkbox" data-chk-id="checklist-thi-cong_17"><span><strong>Máy rửa chén Toshiba &amp; Lọc nước RO:</strong> Chừa đúng khoang tủ bếp dưới cho Toshiba (<code>60,5 × 60 × 82–85 cm</code>, bỏ hậu tủ) + <strong>2 ổ cắm <code>16A</code> âm trong khoang chậu rửa bên cạnh (Toshiba + máy lọc nước RO)</strong> + nhánh cấp/thoát nước ngay cạnh chậu rửa.</span></label></li>
+<li class="chk-li"><label class="chk"><input type="checkbox" data-chk-id="checklist-thi-cong_18"><span><strong>Bếp từ, Mặt bếp, Quầy khô &amp; Đảo bếp:</strong> Kéo <strong>dây riêng <code>4,0–6,0 mm² + PE</code> + RCBO <code>32A</code></strong> cho bếp từ; ổ cắm mặt bàn bếp Nam (<code>+1,15 m</code>) + <strong>cụm gia dụng khô dưới tủ trên tường Bắc cạnh tủ lạnh (<code>+1,15 m</code>)</strong>; ống hút mùi giấu trong tủ trên xả thẳng ra ngoài; <em>(nếu chọn PA 2)</em> chôn <strong>ống gen ổ cắm âm sàn cho Đảo bếp</strong> trước khi đổ bê tông nền!</span></label></li>
+<li class="chk-li"><label class="chk"><input type="checkbox" data-chk-id="checklist-thi-cong_19"><span><strong>Máy lạnh LG (4 vị trí tối ưu lạnh &amp; dễ vệ sinh), Giấu 100% Cục nóng NGOÀI NHÀ &amp; Thoát ngưng:</strong> Treo dàn lạnh đúng tường có nền trống dễ đặt thang xịt rửa; <strong>100% ống thoát ngưng đi âm bọc bảo ôn dốc <code>≥ 2%</code> có bẫy U chống mùi</strong> (tuyệt đối không nhỏ giọt ra ngoài); <strong>đưa 100% 4 cục nóng ra ngoài nhà và bọc hộp lam thoáng khí <code>≥ 60%</code></strong> (<code>CD-1/2</code> ở góc cao kín khoang xe máy Tây phía trên lọc tổng, né cửa sổ PK; <code>CD-3/4</code> ở mảng tường đặc Đông-Bắc ngoài phòng <code>Giặt phơi</code> <code>[3,35..5,05 m]</code>, né cửa sổ Bắc <code>[1,45..3,15]</code>), tuyệt đối không đặt cục nóng trong không gian nhà hay lấn ranh hông phải.</span></label></li>
+<li class="chk-li"><label class="chk"><input type="checkbox" data-chk-id="checklist-thi-cong_20"><span><strong>2 WC, Tắm chung &amp; Quạt hút âm trần <code>WC Master</code>:</strong> Chừa sẵn <strong>ổ cắm IP44 thấp (<code>+0,35 m</code>) cạnh bồn cầu</strong> <code>WC chung</code> &amp; <code>WC Master</code> chờ nắp rửa điện tử; đi sẵn lộ <code>RCBO 20A/30mA</code> + ống nước nóng cho <code>Tắm chung</code>; lắp <strong>quạt hút mùi âm trần <code>Ø100</code> trong <code>WC Master</code> đi ống cứng trong khoang trần xả thẳng ra chụp che mưa ngoài tường Bắc (<code>+2,85 m</code>, kèm van 1 chiều)</strong> để mùi không bao giờ lọt sang phòng <code>Giặt phơi</code>.</span></label></li>
+<li class="chk-li"><label class="chk"><input type="checkbox" data-chk-id="checklist-thi-cong_21"><span><strong>Âm tường Vách TV &amp; Dây mạng LAN:</strong> Chôn <strong>ống gen Ø40 âm tường vách nhựa nano sau TV PK</strong> nối từ ổ <code>+0,35 m</code> lên <code>+1,15 m</code> để giấu dây; kéo sẵn dây mạng <strong>Cat6 âm tường</strong> đến kệ TV, <strong>dưới gầm bàn <code>1m6</code> Master (<code>+0,30 m</code>, 2 dây)</strong> và gầm bàn học PN 2/3.</span></label></li>
+<li class="chk-li"><label class="chk"><input type="checkbox" data-chk-id="checklist-thi-cong_22"><span><strong>Ổ cắm dưới gầm bàn <code>1m6</code> Master, <code>Giặt phơi</code> &amp; Tiện ích:</strong> Đặt <strong>cụm 4–6 ổ cắm + 2 LAN dưới gầm bàn <code>1m6</code> Master ở cốt <code>+0,30 m</code></strong> (đúng giữa khoang chân né hộc tủ kéo <code>0..0,44 m</code>, kèm nắp &amp; máng thu dây dưới mặt bàn); công tắc <strong>2 chiều</strong> tại cửa &amp; đầu giường 3 PN (<code>+0,65 m</code>, dư ổ + quạt đứng KDK) và 2 đầu hành lang; ổ cắm bàn trang điểm (<code>+0,90 m</code>); <strong>KHÔNG kéo ổ TV và KHÔNG quạt trần trong 3 PN</strong>; ổ sạc <strong>Tineco</strong> cuối hành lang cách cửa phòng <code>Giặt phơi</code> <code>~1,05 m</code>; trong <strong>Phòng <code>Giặt phơi</code></strong> lắp <strong>ổ đôi IP55 <code>16A</code> (<code>x = 1,33, +1,15 m</code>)</strong> cho Electrolux + chờ sấy, <strong>ổ tủ gấp đồ (<code>x = 3,55, +1,10 m</code>)</strong>, <strong>cấp/thoát chậu giặt tay</strong> (không lắp gương kính), phễu thu sàn riêng và <strong>vòi rửa sân sau</strong>.</span></label></li>
+<li class="chk-li"><label class="chk"><input type="checkbox" data-chk-id="checklist-thi-cong_23"><span><strong>Chống ngập &amp; Thoát nước sân trước:</strong> Đã lắp <strong>van một chiều chống triều</strong> tại hố ga thoát tổng; <strong>mương thu nước âm + nắp đan</strong> dọc ranh sân trước chảy dốc tốt ra cống.</span></label></li>
+</ul>
+<hr>
+<h2 id="phần-4-chống-thấm-cán-nền-phẳng-cửa-trần-nano">Phần 4 — Chống thấm, Cán nền phẳng, Cửa &amp; Trần Nano</h2>
+<ul>
+<li class="chk-li"><label class="chk"><input type="checkbox" data-chk-id="checklist-thi-cong_24"><span><strong>Test ngâm thử nước 48 giờ</strong> (đo vạch mực nước, kiểm tra thấm mặt dưới/tường lân cận) tại:</span></label><ul>
+<li class="chk-li"><label class="chk"><input type="checkbox" data-chk-id="checklist-thi-cong_25"><span>Sân trong <code>5,95 m²</code> (<code>PA 1/2/3</code>)</span></label></li>
+<li class="chk-li"><label class="chk"><input type="checkbox" data-chk-id="checklist-thi-cong_26"><span>WC chung, Tắm chung, WC Master &amp; Phòng <code>Giặt phơi</code> (<code>8,66 m²</code>)</span></label></li>
+<li class="chk-li"><label class="chk"><input type="checkbox" data-chk-id="checklist-thi-cong_27"><span>Sàn mái BTCT (nếu chọn phương án mái BTCT toàn khối) &amp; chống thấm cổ ống hút mùi <code>WC Master</code> ngoài tường Bắc.</span></label></li>
+</ul></li>
+<li class="chk-li"><label class="chk"><input type="checkbox" data-chk-id="checklist-thi-cong_28"><span><strong>Kiểm tra độ phẳng sàn cho Robot Roborock &amp; Phễu thoát <code>Giặt phơi</code>:</strong> Gạch lát giữa Phòng khách – Bếp – Hành lang – 3 Phòng ngủ <strong>liền cốt 100%, không tạo nẹp/gờ cao quá 1 cm</strong> (giật cốt nhẹ tại 2 WC, phòng <code>Giặt phơi</code> dốc êm về phễu thu riêng có bẫy ngăn mùi, và khu vực trời mở Sân trong/Sân sau).</span></label></li>
+<li class="chk-li"><label class="chk"><input type="checkbox" data-chk-id="checklist-thi-cong_29"><span><strong>Trần &amp; Vách TV / Bàn thờ Nhựa Nano vân gỗ:</strong> Kiểm tra khung xương chắc chắn, mí ghép tấm nano khít đẹp, vị trí lỗ khoét ty <strong>quạt trần Mr. Vũ</strong> và đèn âm trần chuẩn tâm phòng.</span></label></li>
+</ul>
+<hr>
+<h2 id="phần-5-nội-thất-thiết-bị-bàn-giao-hoàn-công">Phần 5 — Nội thất, Thiết bị &amp; Bàn giao Hoàn công</h2>
+<ul>
+<li class="chk-li"><label class="chk"><input type="checkbox" data-chk-id="checklist-thi-cong_30"><span><strong>Kiểm tra nguyên tắc "Né Kính":</strong> Tủ bếp dùng cánh Melamine/Laminate mờ hoặc gỗ PU 2K (<strong>không cánh kính</strong>); vách ngăn Khách–Bếp là <strong>lam gỗ/nhựa</strong>; tủ áo phòng ngủ dùng cánh kín.</span></label></li>
+<li class="chk-li"><label class="chk"><input type="checkbox" data-chk-id="checklist-thi-cong_31"><span><strong>Tủ bếp trên kịch trần &amp; Phụ kiện:</strong> Lắp đủ <strong>hệ tủ bếp trên kịch trần chữ L + cầu trên cửa sổ + cánh Bắc trên hốc Roborock</strong> đúng cánh kín né kính, hút mùi âm tủ gọn đẹp, có đèn LED hắt mặt đá; thùng dưới chịu nước, mặt đá <strong>Granite Kim Sa Trung / Quartz</strong> ít mối nối, ray/bản lề giảm chấn đúng hãng.</span></label></li>
+<li class="chk-li"><label class="chk"><input type="checkbox" data-chk-id="checklist-thi-cong_32"><span><strong>Bàn thờ (Phòng khách):</strong> Đặt đúng vị trí tựa lưng vào vách nhựa nano vững chắc, phía sau thoáng (không đụng WC hay bếp), mặt quay hướng mặt tiền, khoảng cách an toàn với cửa chính và TV.</span></label></li>
+<li class="chk-li"><label class="chk"><input type="checkbox" data-chk-id="checklist-thi-cong_33"><span><strong>Chạy thử tải toàn hệ thống:</strong> Bật đồng thời bếp từ + máy lạnh + máy bơm/lọc tổng + quạt trần + kiểm tra CB chống giật (ELCB/RCBO) nhảy thử hoạt động tốt.</span></label></li>
+<li class="chk-li"><label class="chk"><input type="checkbox" data-chk-id="checklist-thi-cong_34"><span><strong>Hồ sơ lưu giữ khi nhận nhà:</strong></span></label><ul>
+<li class="chk-li"><label class="chk"><input type="checkbox" data-chk-id="checklist-thi-cong_35"><span>Bộ ảnh/video đường ống điện – nước – ống đồng âm tường.</span></label></li>
+<li class="chk-li"><label class="chk"><input type="checkbox" data-chk-id="checklist-thi-cong_36"><span>Bản vẽ hoàn công thực tế (phục vụ bảo trì, sửa chữa điện nước về sau).</span></label></li>
+</ul></li>
+</ul>
+  </article>
+  <footer class="doc-foot">
+    Bản tham khảo công năng &amp; góp ý kỹ thuật (không cấp quyền sao chép hay tải bản vẽ gốc) — Dữ liệu riêng tư lưu nội bộ.
+  </footer>
+</main>
+<button type="button" id="to-top" aria-label="Lên đầu trang" title="Lên đầu trang">↑ Đầu trang</button>
+<script>(function(){var b=document.getElementById("to-top");if(!b)return;window.addEventListener("scroll",function(){b.classList.toggle("show",window.scrollY>260);},{passive:true});b.addEventListener("click",function(){window.scrollTo({top:0,behavior:"smooth"});});})();</script>
+<script>(function(){["contextmenu","copy","cut","selectstart"].forEach(function(ev){document.addEventListener(ev,function(e){e.preventDefault();});});document.addEventListener("keydown",function(e){if((e.ctrlKey||e.metaKey)&&["c","x","s","p","u","a"].indexOf((e.key||"").toLowerCase())>=0)e.preventDefault();});})();</script>
+<script>
+(function(){
+  var bar = document.getElementById("chk-bar");
+  if (!bar) return;
+  var boxes = Array.prototype.slice.call(document.querySelectorAll("input[data-chk-id]"));
+  var stat = document.getElementById("chk-stat"), fill = document.getElementById("chk-fill");
+  function load() {
+    try { return JSON.parse(localStorage.getItem("mdh2027_chk") || "{}"); } catch (e) { return {}; }
+  }
+  function save(data) {
+    try { localStorage.setItem("mdh2027_chk", JSON.stringify(data)); } catch (e) {}
+  }
+  function refresh() {
+    var done = boxes.filter(function(b){ return b.checked; }).length;
+    if (stat) stat.textContent = done + " / " + boxes.length + " hạng mục";
+    if (fill) fill.style.width = (boxes.length ? Math.round(done * 100 / boxes.length) : 0) + "%";
+  }
+  var saved = load();
+  boxes.forEach(function(b) {
+    var id = b.getAttribute("data-chk-id");
+    if (Object.prototype.hasOwnProperty.call(saved, id)) b.checked = !!saved[id];
+    b.addEventListener("change", function() {
+      var cur = load();
+      cur[id] = b.checked;
+      save(cur);
+      refresh();
+    });
+  });
+  var reset = document.getElementById("chk-reset");
+  if (reset) reset.addEventListener("click", function() {
+    boxes.forEach(function(b){ b.checked = false; });
+    save({});
+    refresh();
+  });
+  refresh();
+})();
+</script>
+</body>
+</html>

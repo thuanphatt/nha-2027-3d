@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+<title>Tóm tắt Công năng &amp; Diện tích (Tham khảo 3D) — Nhà Mới 2027</title>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<style>
+  :root { --ink:#1f2328; --muted:#5d6670; --bg:#f5f4f0; --card:#ffffff; --line:#dfe3e8;
+    --accent:#23506b; --soft:#edf3f7; --warn:#fff8e6; }
+  * { box-sizing:border-box; }
+  html, body { margin:0; padding:0; background:var(--bg); color:var(--ink);
+    font-family:"Segoe UI",system-ui,-apple-system,Arial,sans-serif; line-height:1.6; }
+  .topbar { position:sticky; top:0; z-index:20; background:rgba(255,255,255,0.96);
+    backdrop-filter:blur(8px); border-bottom:1px solid var(--line); padding:8px 14px; }
+  .topbar-inner { max-width:1020px; margin:0 auto; display:flex; align-items:center;
+    gap:8px; flex-wrap:wrap; justify-content:space-between; }
+  .nav-group { display:flex; align-items:center; gap:6px; flex-wrap:wrap; }
+  .nav-group a, .print-btn { font:inherit; font-size:12.5px; font-weight:500; text-decoration:none;
+    color:var(--ink); background:#fff; border:1px solid var(--line); border-radius:8px;
+    padding:5px 10px; cursor:pointer; transition:border-color .15s,background .15s,color .15s; }
+  .nav-group a:hover, .print-btn:hover { border-color:var(--accent); color:var(--accent); }
+  .nav-group a.primary { background:var(--accent); color:#fff; border-color:var(--accent); font-weight:600; }
+  .nav-group a.mep-go { background:#e8f4fa; color:#0d4766; border-color:#b5d7ea; font-weight:600; }
+  .nav-group a.on { background:#1f2328; color:#fff; border-color:#1f2328; }
+  main { max-width:1020px; margin:16px auto 40px; padding:0 12px; }
+  article { background:var(--card); border:1px solid var(--line); border-radius:14px;
+    padding:24px 28px; box-shadow:0 2px 12px rgba(0,0,0,0.04); }
+  h1 { margin:0 0 12px; font-size:24px; line-height:1.25; color:#132a3a; }
+  h2 { margin:26px 0 10px; font-size:18px; color:var(--accent); padding-top:10px;
+    border-top:1px solid #eef1f4; scroll-margin-top:68px; }
+  h3 { margin:18px 0 8px; font-size:15.5px; color:#2b3640; }
+  p { margin:8px 0 12px; }
+  a { color:#1b5c85; }
+  code { font-family:Consolas,"Courier New",monospace; font-size:0.9em; background:#f2f4f7;
+    padding:1px 5px; border-radius:5px; color:#0f3850; }
+  blockquote { margin:12px 0 16px; padding:10px 14px; background:var(--soft);
+    border-left:4px solid var(--accent); border-radius:0 8px 8px 0; font-size:14px; }
+  blockquote p { margin:0; }
+  hr { border:0; border-top:1px solid var(--line); margin:20px 0; }
+  ul, ol { margin:8px 0 14px; padding-left:22px; }
+  li { margin:5px 0; }
+  .toc { display:flex; flex-wrap:wrap; align-items:center; gap:6px; margin:12px 0 18px;
+    padding:10px 12px; background:#f8fafb; border:1px solid var(--line); border-radius:10px; }
+  .toc span { font-size:12px; font-weight:600; color:var(--muted); margin-right:4px; }
+  .toc a { font-size:12px; text-decoration:none; background:#fff; border:1px solid var(--line);
+    color:var(--ink); padding:3px 9px; border-radius:999px; }
+  .toc a:hover { border-color:var(--accent); color:var(--accent); }
+  .table-wrap { overflow-x:auto; margin:12px 0 18px; border:1px solid var(--line); border-radius:10px; }
+  table { width:100%; border-collapse:collapse; font-size:13.5px; min-width:560px; }
+  th, td { padding:8px 10px; border-bottom:1px solid #eceff3; vertical-align:top; }
+  th { background:#f3f6f9; color:#1f2f3d; font-weight:600; }
+  tr:last-child td { border-bottom:0; }
+  .diagram { margin:14px 0 18px; padding:14px; background:#f8fbfd; border:1px solid #d5e4ee;
+    border-radius:12px; }
+  .diag-spine { display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin-bottom:10px; }
+  .diag-node { padding:8px 12px; border-radius:9px; font-size:12.5px; font-weight:600;
+    background:#fff; border:1.5px solid var(--accent); color:#132a3a; line-height:1.35; }
+  .diag-root { background:#eef5fa; }
+  .diag-hub { background:var(--accent); color:#fff; flex:1 1 240px; }
+  .diag-arrow { font-weight:700; color:var(--accent); font-size:16px; }
+  .diag-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:8px; }
+  .diag-branch { background:#fff; border:1px solid #c9dce8; border-left:4px solid #1e88e5;
+    border-radius:8px; padding:7px 10px; font-size:12.5px; line-height:1.4; }
+  .diag-always { border-left-color:#d32f2f; background:#fff8f8; }
+  .diag-drain-row { margin-top:10px; padding-top:10px; border-top:1px dashed #b9cfe0;
+    display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:8px; }
+  .diag-cond { background:#eefaf9; border:1px solid #a8dcd7; border-left:4px solid #00acc1;
+    border-radius:8px; padding:8px 10px; font-size:12.5px; }
+  .diag-drain { background:#f0f8f1; border:1px solid #b5dbb9; border-left:4px solid #2e7d32;
+    border-radius:8px; padding:8px 10px; font-size:12.5px; font-weight:600; }
+  .chk-bar { display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap;
+    margin:12px 0 18px; padding:12px 14px; background:var(--soft); border:1px solid #c8dae6; border-radius:10px; }
+  .chk-bar b { font-size:13.5px; }
+  .chk-bar span { font-size:13px; color:var(--accent); font-weight:600; }
+  .chk-track { width:220px; max-width:100%; height:7px; background:#d8e3ec; border-radius:999px; margin-top:6px; overflow:hidden; }
+  #chk-fill { height:100%; width:0%; background:#2e7d32; transition:width .2s; }
+  #chk-reset { font:inherit; font-size:12px; padding:5px 10px; border-radius:8px; border:1px solid var(--line);
+    background:#fff; cursor:pointer; color:var(--muted); }
+  #chk-reset:hover { border-color:var(--accent); color:var(--accent); }
+  .chk-li { list-style:none; margin-left:-18px; }
+  .chk { display:flex; align-items:flex-start; gap:8px; cursor:pointer; padding:2px 0; }
+  .chk input { width:17px; height:17px; margin-top:3px; flex:0 0 auto; accent-color:var(--accent); cursor:pointer; }
+  .chk input:checked + span { color:#4b5563; text-decoration:line-through; }
+  footer.doc-foot { margin-top:16px; text-align:center; font-size:12px; color:var(--muted); }
+  @media (max-width:640px) {
+    article { padding:16px 14px; border-radius:10px; }
+    h1 { font-size:19px; } h2 { font-size:16px; }
+    .nav-group a, .print-btn { font-size:11.5px; padding:4px 8px; }
+  }
+  article { user-select:none; -webkit-user-select:none; }
+  @media print { body { display:none !important; } }
+  html.in-drawer .topbar { display:none; }
+  html.in-drawer main { margin-top:10px; }
+  .nav-group { flex-wrap:nowrap; overflow-x:auto; -webkit-overflow-scrolling:touch; max-width:100%; }
+  .nav-group a { white-space:nowrap; flex:0 0 auto; }
+  #to-top { position:fixed; right:16px; bottom:16px; z-index:30; opacity:0; pointer-events:none; font:inherit; font-size:12px; font-weight:600; padding:8px 12px; border-radius:999px; border:1px solid var(--accent); background:var(--accent); color:#fff; cursor:pointer; box-shadow:0 4px 14px rgba(0,0,0,0.2); transition:opacity .2s, transform .2s; transform:translateY(8px); }
+  #to-top.show { opacity:1; pointer-events:auto; transform:translateY(0); }
+</style>
+<script>if(window.self!==window.top)document.documentElement.classList.add("in-drawer");</script>
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <nav class="nav-group" aria-label="Quay lại 3D và chuyển tài liệu">
+      <a href="../index.html" class="primary">← Mô hình 3D</a>
+      
+      <a href="ban-ve-2d.html">📐 Bản vẽ 2D</a><a href="dien-nuoc-may-lanh.html">⚡ Điện &amp; Lạnh</a><a href="dac-ta-thiet-ke.html" class="on">🏠 Công năng</a><a href="checklist-thi-cong.html">✅ Checklist</a><a href="vat-lieu-thiet-bi.html">🛠️ Vật liệu</a>
+    </nav>
+    
+  </div>
+</header>
+<main>
+  <article>
+    
+    <nav class="toc" aria-label="Mục lục nhanh"><span>Mục lục:</span><a href="#1-bố-cục-không-gian-giải-pháp-thông-gió-tự-nhiên">1. Bố cục Không gian &amp; Giải pháp Thông gió Tự nhiên</a><a href="#2-bảng-diện-tích-tham-khảo-pa-1-gỗ-ấm">2. Bảng Diện tích Tham khảo (PA 1 · Gỗ ấm)</a><a href="#3-so-sánh-4-phương-án-trên-mô-hình-3d">3. So sánh 4 Phương án trên Mô hình 3D</a></nav>
+    <h1 id="tóm-tắt-công-năng-diện-tích-tham-khảo-3d">Tóm tắt Công năng &amp; Diện tích (Tham khảo 3D)</h1>
+<blockquote><p><strong>Phiên bản:</strong> Concept Sơ bộ — Revision J (<strong>4 phương án kiến trúc hiện đại 1 tầng</strong>, kiểm tra quy tắc <code>0 errors · 0 warnings</code>)<br><strong>Phạm vi công khai:</strong> Tài liệu này tóm tắt bố cục công năng, giải pháp lấy sáng/thông gió tự nhiên và bảng diện tích tham khảo cho mô hình 3D. Bản vẽ CAD chi tiết, sơ đồ kỹ thuật và dự toán được lưu giữ riêng nội bộ.</p></blockquote>
+<hr>
+<h2 id="1-bố-cục-không-gian-giải-pháp-thông-gió-tự-nhiên">1. Bố cục Không gian &amp; Giải pháp Thông gió Tự nhiên</h2>
+<ol>
+<li><strong>Sân trước &amp; Hiên đón:</strong> Chia gọn khu để xe máy bên Trái và hiên lối vào chính thoáng rộng bên Phải, giữ trục nhìn thoáng mặt tiền.</li>
+<li><strong>Không gian Sinh hoạt chung (<code>Phòng khách</code> &amp; <code>Bếp + Ăn</code>):</strong> Liên thông theo chiều dọc, tách nhẹ bằng vách lam gỗ để phòng khách trang nghiêm mà vẫn thông gió tự nhiên; bếp bố trí <strong>tủ bếp trên kịch trần (cánh kín né kính)</strong> kết hợp cửa sổ lấy sáng trực tiếp.</li>
+<li><strong>Trục Hành lang nội bộ (<code>1,10 m</code>):</strong> Sàn lát phẳng không gờ bậc chạy dọc một bên từ Bếp xuống cuối nhà, kết nối thẳng vào khu <code>Giặt phơi</code> để không phải đi xuyên qua các phòng ngủ.</li>
+<li><strong>Cụm Ngủ phụ &amp; Vệ sinh chung quanh <code>Sân trong</code> (<code>2,05 × 2,90 m</code>):</strong><ul>
+<li><strong>2 Phòng ngủ (<code>10,93 m²</code>/phòng):</strong> Mở cửa sổ trực tiếp ra giếng trời <code>Sân trong</code> đón sáng và đối lưu gió.</li>
+<li><strong><code>WC chung</code> (<code>2,40 m²</code>) &amp; <code>Tắm chung</code> (<code>3,60 m²</code>):</strong> Tách làm 2 phòng độc lập để sử dụng cùng lúc không vướng nhau, ưu tiên không gian rộng hơn cho khu tắm.</li>
+</ul></li>
+<li><strong>Khu <code>Master</code> vuông vức &amp; <code>Trang điểm</code> (<code>16,00 m²</code> + <code>2,73 m²</code>):</strong> Phòng ngủ vuông gọn, kết nối vòm mở sang góc trang điểm có cửa sổ riêng và <code>WC Master</code> (<code>2,80 m²</code>) cửa khuất <code>90°</code>.</li>
+<li><strong>Khu <code>Giặt phơi</code> có mái che (<code>8,66 m²</code>) &amp; <code>Sân sau</code> phơi nắng:</strong> Đặt máy giặt + chờ sấy, chậu giặt tay (không gương kính), tủ gấp đồ và giàn phơi có mái che thông thoáng qua 2 cửa sổ; nối thẳng ra khoảng sân sau phơi nắng trực tiếp.</li>
+</ol>
+<hr>
+<h2 id="2-bảng-diện-tích-tham-khảo-pa-1-gỗ-ấm">2. Bảng Diện tích Tham khảo (PA 1 · Gỗ ấm)</h2>
+<div class="table-wrap"><table><thead><tr>
+<th style="text-align:left">Không gian</th>
+<th style="text-align:left">Quy cách</th>
+<th style="text-align:right">Diện tích (m²)</th>
+<th style="text-align:left">Ghi chú</th>
+</tr></thead><tbody>
+<tr>
+<td style="text-align:left"><strong>Phòng khách (có Bàn thờ)</strong></td>
+<td style="text-align:left"><code>5,25 × 3,20 m</code></td>
+<td style="text-align:right"><strong>16,80</strong></td>
+<td style="text-align:left">Ngăn ước lệ với Bếp bằng vách lam</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Bếp + Bàn ăn</strong></td>
+<td style="text-align:left"><code>5,25 × 2,80 m</code></td>
+<td style="text-align:right"><strong>14,70</strong></td>
+<td style="text-align:left">Tủ bếp trên kịch trần cánh mờ, cửa sổ hông</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Phòng ngủ 2</strong></td>
+<td style="text-align:left"><code>4,05 × 2,70 m</code></td>
+<td style="text-align:right"><strong>10,93</strong></td>
+<td style="text-align:left">Cửa lệch trục giường, cửa sổ ra Sân trong</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>WC chung</strong></td>
+<td style="text-align:left"><code>2,00 × 1,20 m</code></td>
+<td style="text-align:right"><strong>2,40</strong></td>
+<td style="text-align:left">Tách riêng khỏi phòng tắm (~40%)</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Tắm chung</strong></td>
+<td style="text-align:left"><code>2,00 × 1,80 m</code></td>
+<td style="text-align:right"><strong>3,60</strong></td>
+<td style="text-align:left">Khoảng thay đồ khô + khu sen (~60%)</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Phòng ngủ 3</strong></td>
+<td style="text-align:left"><code>4,05 × 2,70 m</code></td>
+<td style="text-align:right"><strong>10,93</strong></td>
+<td style="text-align:left">Đối xứng qua Sân trong, lấy sáng tự nhiên</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Phòng ngủ Master</strong></td>
+<td style="text-align:left"><code>4,05 × 3,95 m</code></td>
+<td style="text-align:right"><strong>16,00</strong></td>
+<td style="text-align:left">Vuông vức, tủ kịch trần &amp; bàn làm việc <code>1m6</code></td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Góc trang điểm</strong></td>
+<td style="text-align:left"><code>1,95 × 1,40 m</code></td>
+<td style="text-align:right"><strong>2,73</strong></td>
+<td style="text-align:left">Lấy sáng tự nhiên, gương không chiếu giường</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>WC Master</strong></td>
+<td style="text-align:left"><code>2,00 × 1,40 m</code></td>
+<td style="text-align:right"><strong>2,80</strong></td>
+<td style="text-align:left">Cửa khuất <code>90°</code>, thông gió độc lập</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Phòng Giặt phơi</strong></td>
+<td style="text-align:left"><code>5,25 × 1,65 m</code></td>
+<td style="text-align:right"><strong>8,66</strong></td>
+<td style="text-align:left">Có mái che, đối lưu 2 cửa sổ ra sân sau</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Hành lang &amp; Tường</strong></td>
+<td style="text-align:left"><code>1,10 m</code> + tường</td>
+<td style="text-align:right"><strong>16,01 + 16,18</strong></td>
+<td style="text-align:left">Sàn phẳng liên hoàn không gờ bậc</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Tổng diện tích sàn xây dựng</strong></td>
+<td style="text-align:left">Giới hạn: <code>125,00 m²</code></td>
+<td style="text-align:right"><strong>**121,75</strong>**</td>
+<td style="text-align:left">Số liệu trích từ mô hình PA 1</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h2 id="3-so-sánh-4-phương-án-trên-mô-hình-3d">3. So sánh 4 Phương án trên Mô hình 3D</h2>
+<div class="table-wrap"><table><thead><tr>
+<th style="text-align:left">Phương án</th>
+<th style="text-align:left">Phong cách</th>
+<th style="text-align:right">Tổng diện tích (m²)</th>
+<th style="text-align:left">Điểm khác biệt chính</th>
+</tr></thead><tbody>
+<tr>
+<td style="text-align:left"><strong>PA 1 · Gỗ ấm</strong></td>
+<td style="text-align:left">Hiện đại · Mái bằng</td>
+<td style="text-align:right"><strong>121,75</strong></td>
+<td style="text-align:left">Bố cục cân đối, tủ bếp trên kịch trần, sân trong giữa nhà</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>PA 2 · Japandi</strong></td>
+<td style="text-align:left">Nhật – Bắc Âu · Lam gỗ</td>
+<td style="text-align:right"><strong>126,27</strong></td>
+<td style="text-align:left">Bếp mở rộng có <strong>Đảo bếp</strong>, Master xoay giường tựa Đông</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>PA 3 · Tối giản Xám</strong></td>
+<td style="text-align:left">Đá &amp; Óc chó · Open-Plan</td>
+<td style="text-align:right"><strong>121,75</strong></td>
+<td style="text-align:left">Vách che bếp từ cửa chính, Master hệ tủ <code>2m8</code></td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>PA 4 · Mái dốc</strong></td>
+<td style="text-align:left">Nhiệt đới · Mái dốc <code>22°</code></td>
+<td style="text-align:right"><strong>124,87</strong></td>
+<td style="text-align:left">Mái dốc thoáng cao, giường PN 2/3 tựa Tây, Tắm <code>3,84 m²</code>, sân trà sau</td>
+</tr>
+</tbody></table></div>
+  </article>
+  <footer class="doc-foot">
+    Bản tham khảo công năng &amp; góp ý kỹ thuật (không cấp quyền sao chép hay tải bản vẽ gốc) — Dữ liệu riêng tư lưu nội bộ.
+  </footer>
+</main>
+<button type="button" id="to-top" aria-label="Lên đầu trang" title="Lên đầu trang">↑ Đầu trang</button>
+<script>(function(){var b=document.getElementById("to-top");if(!b)return;window.addEventListener("scroll",function(){b.classList.toggle("show",window.scrollY>260);},{passive:true});b.addEventListener("click",function(){window.scrollTo({top:0,behavior:"smooth"});});})();</script>
+<script>(function(){["contextmenu","copy","cut","selectstart"].forEach(function(ev){document.addEventListener(ev,function(e){e.preventDefault();});});document.addEventListener("keydown",function(e){if((e.ctrlKey||e.metaKey)&&["c","x","s","p","u","a"].indexOf((e.key||"").toLowerCase())>=0)e.preventDefault();});})();</script>
+<script>
+(function(){
+  var bar = document.getElementById("chk-bar");
+  if (!bar) return;
+  var boxes = Array.prototype.slice.call(document.querySelectorAll("input[data-chk-id]"));
+  var stat = document.getElementById("chk-stat"), fill = document.getElementById("chk-fill");
+  function load() {
+    try { return JSON.parse(localStorage.getItem("mdh2027_chk") || "{}"); } catch (e) { return {}; }
+  }
+  function save(data) {
+    try { localStorage.setItem("mdh2027_chk", JSON.stringify(data)); } catch (e) {}
+  }
+  function refresh() {
+    var done = boxes.filter(function(b){ return b.checked; }).length;
+    if (stat) stat.textContent = done + " / " + boxes.length + " hạng mục";
+    if (fill) fill.style.width = (boxes.length ? Math.round(done * 100 / boxes.length) : 0) + "%";
+  }
+  var saved = load();
+  boxes.forEach(function(b) {
+    var id = b.getAttribute("data-chk-id");
+    if (Object.prototype.hasOwnProperty.call(saved, id)) b.checked = !!saved[id];
+    b.addEventListener("change", function() {
+      var cur = load();
+      cur[id] = b.checked;
+      save(cur);
+      refresh();
+    });
+  });
+  var reset = document.getElementById("chk-reset");
+  if (reset) reset.addEventListener("click", function() {
+    boxes.forEach(function(b){ b.checked = false; });
+    save({});
+    refresh();
+  });
+  refresh();
+})();
+</script>
+</body>
+</html>

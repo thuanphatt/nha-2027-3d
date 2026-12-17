@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+<title>Kinh nghiệm Chọn Vật liệu, Nội thất &amp; Thiết bị — Nhà Mới 2027</title>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<style>
+  :root { --ink:#1f2328; --muted:#5d6670; --bg:#f5f4f0; --card:#ffffff; --line:#dfe3e8;
+    --accent:#23506b; --soft:#edf3f7; --warn:#fff8e6; }
+  * { box-sizing:border-box; }
+  html, body { margin:0; padding:0; background:var(--bg); color:var(--ink);
+    font-family:"Segoe UI",system-ui,-apple-system,Arial,sans-serif; line-height:1.6; }
+  .topbar { position:sticky; top:0; z-index:20; background:rgba(255,255,255,0.96);
+    backdrop-filter:blur(8px); border-bottom:1px solid var(--line); padding:8px 14px; }
+  .topbar-inner { max-width:1020px; margin:0 auto; display:flex; align-items:center;
+    gap:8px; flex-wrap:wrap; justify-content:space-between; }
+  .nav-group { display:flex; align-items:center; gap:6px; flex-wrap:wrap; }
+  .nav-group a, .print-btn { font:inherit; font-size:12.5px; font-weight:500; text-decoration:none;
+    color:var(--ink); background:#fff; border:1px solid var(--line); border-radius:8px;
+    padding:5px 10px; cursor:pointer; transition:border-color .15s,background .15s,color .15s; }
+  .nav-group a:hover, .print-btn:hover { border-color:var(--accent); color:var(--accent); }
+  .nav-group a.primary { background:var(--accent); color:#fff; border-color:var(--accent); font-weight:600; }
+  .nav-group a.mep-go { background:#e8f4fa; color:#0d4766; border-color:#b5d7ea; font-weight:600; }
+  .nav-group a.on { background:#1f2328; color:#fff; border-color:#1f2328; }
+  main { max-width:1020px; margin:16px auto 40px; padding:0 12px; }
+  article { background:var(--card); border:1px solid var(--line); border-radius:14px;
+    padding:24px 28px; box-shadow:0 2px 12px rgba(0,0,0,0.04); }
+  h1 { margin:0 0 12px; font-size:24px; line-height:1.25; color:#132a3a; }
+  h2 { margin:26px 0 10px; font-size:18px; color:var(--accent); padding-top:10px;
+    border-top:1px solid #eef1f4; scroll-margin-top:68px; }
+  h3 { margin:18px 0 8px; font-size:15.5px; color:#2b3640; }
+  p { margin:8px 0 12px; }
+  a { color:#1b5c85; }
+  code { font-family:Consolas,"Courier New",monospace; font-size:0.9em; background:#f2f4f7;
+    padding:1px 5px; border-radius:5px; color:#0f3850; }
+  blockquote { margin:12px 0 16px; padding:10px 14px; background:var(--soft);
+    border-left:4px solid var(--accent); border-radius:0 8px 8px 0; font-size:14px; }
+  blockquote p { margin:0; }
+  hr { border:0; border-top:1px solid var(--line); margin:20px 0; }
+  ul, ol { margin:8px 0 14px; padding-left:22px; }
+  li { margin:5px 0; }
+  .toc { display:flex; flex-wrap:wrap; align-items:center; gap:6px; margin:12px 0 18px;
+    padding:10px 12px; background:#f8fafb; border:1px solid var(--line); border-radius:10px; }
+  .toc span { font-size:12px; font-weight:600; color:var(--muted); margin-right:4px; }
+  .toc a { font-size:12px; text-decoration:none; background:#fff; border:1px solid var(--line);
+    color:var(--ink); padding:3px 9px; border-radius:999px; }
+  .toc a:hover { border-color:var(--accent); color:var(--accent); }
+  .table-wrap { overflow-x:auto; margin:12px 0 18px; border:1px solid var(--line); border-radius:10px; }
+  table { width:100%; border-collapse:collapse; font-size:13.5px; min-width:560px; }
+  th, td { padding:8px 10px; border-bottom:1px solid #eceff3; vertical-align:top; }
+  th { background:#f3f6f9; color:#1f2f3d; font-weight:600; }
+  tr:last-child td { border-bottom:0; }
+  .diagram { margin:14px 0 18px; padding:14px; background:#f8fbfd; border:1px solid #d5e4ee;
+    border-radius:12px; }
+  .diag-spine { display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin-bottom:10px; }
+  .diag-node { padding:8px 12px; border-radius:9px; font-size:12.5px; font-weight:600;
+    background:#fff; border:1.5px solid var(--accent); color:#132a3a; line-height:1.35; }
+  .diag-root { background:#eef5fa; }
+  .diag-hub { background:var(--accent); color:#fff; flex:1 1 240px; }
+  .diag-arrow { font-weight:700; color:var(--accent); font-size:16px; }
+  .diag-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:8px; }
+  .diag-branch { background:#fff; border:1px solid #c9dce8; border-left:4px solid #1e88e5;
+    border-radius:8px; padding:7px 10px; font-size:12.5px; line-height:1.4; }
+  .diag-always { border-left-color:#d32f2f; background:#fff8f8; }
+  .diag-drain-row { margin-top:10px; padding-top:10px; border-top:1px dashed #b9cfe0;
+    display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:8px; }
+  .diag-cond { background:#eefaf9; border:1px solid #a8dcd7; border-left:4px solid #00acc1;
+    border-radius:8px; padding:8px 10px; font-size:12.5px; }
+  .diag-drain { background:#f0f8f1; border:1px solid #b5dbb9; border-left:4px solid #2e7d32;
+    border-radius:8px; padding:8px 10px; font-size:12.5px; font-weight:600; }
+  .chk-bar { display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap;
+    margin:12px 0 18px; padding:12px 14px; background:var(--soft); border:1px solid #c8dae6; border-radius:10px; }
+  .chk-bar b { font-size:13.5px; }
+  .chk-bar span { font-size:13px; color:var(--accent); font-weight:600; }
+  .chk-track { width:220px; max-width:100%; height:7px; background:#d8e3ec; border-radius:999px; margin-top:6px; overflow:hidden; }
+  #chk-fill { height:100%; width:0%; background:#2e7d32; transition:width .2s; }
+  #chk-reset { font:inherit; font-size:12px; padding:5px 10px; border-radius:8px; border:1px solid var(--line);
+    background:#fff; cursor:pointer; color:var(--muted); }
+  #chk-reset:hover { border-color:var(--accent); color:var(--accent); }
+  .chk-li { list-style:none; margin-left:-18px; }
+  .chk { display:flex; align-items:flex-start; gap:8px; cursor:pointer; padding:2px 0; }
+  .chk input { width:17px; height:17px; margin-top:3px; flex:0 0 auto; accent-color:var(--accent); cursor:pointer; }
+  .chk input:checked + span { color:#4b5563; text-decoration:line-through; }
+  footer.doc-foot { margin-top:16px; text-align:center; font-size:12px; color:var(--muted); }
+  @media (max-width:640px) {
+    article { padding:16px 14px; border-radius:10px; }
+    h1 { font-size:19px; } h2 { font-size:16px; }
+    .nav-group a, .print-btn { font-size:11.5px; padding:4px 8px; }
+  }
+  article { user-select:none; -webkit-user-select:none; }
+  @media print { body { display:none !important; } }
+  html.in-drawer .topbar { display:none; }
+  html.in-drawer main { margin-top:10px; }
+  .nav-group { flex-wrap:nowrap; overflow-x:auto; -webkit-overflow-scrolling:touch; max-width:100%; }
+  .nav-group a { white-space:nowrap; flex:0 0 auto; }
+  #to-top { position:fixed; right:16px; bottom:16px; z-index:30; opacity:0; pointer-events:none; font:inherit; font-size:12px; font-weight:600; padding:8px 12px; border-radius:999px; border:1px solid var(--accent); background:var(--accent); color:#fff; cursor:pointer; box-shadow:0 4px 14px rgba(0,0,0,0.2); transition:opacity .2s, transform .2s; transform:translateY(8px); }
+  #to-top.show { opacity:1; pointer-events:auto; transform:translateY(0); }
+</style>
+<script>if(window.self!==window.top)document.documentElement.classList.add("in-drawer");</script>
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <nav class="nav-group" aria-label="Quay lại 3D và chuyển tài liệu">
+      <a href="../index.html" class="primary">← Mô hình 3D</a>
+      
+      <a href="ban-ve-2d.html">📐 Bản vẽ 2D</a><a href="dien-nuoc-may-lanh.html">⚡ Điện &amp; Lạnh</a><a href="dac-ta-thiet-ke.html">🏠 Công năng</a><a href="checklist-thi-cong.html">✅ Checklist</a><a href="vat-lieu-thiet-bi.html" class="on">🛠️ Vật liệu</a>
+    </nav>
+    
+  </div>
+</header>
+<main>
+  <article>
+    
+    <nav class="toc" aria-label="Mục lục nhanh"><span>Mục lục:</span><a href="#1-nguyên-tắc-chọn-đồ-vật-liệu-cần-né">1. Nguyên tắc chọn đồ &amp; Vật liệu cần NÉ</a><a href="#2-hoàn-thiện-trần-vách-nội-thất-gỗ-đá-nệm">2. Hoàn thiện, Trần Vách &amp; Nội thất Gỗ / Đá / Nệm</a><a href="#3-danh-sách-thiết-bị-gia-dụng-tiện-ích-đáng-từng-đồng">3. Danh sách Thiết bị Gia dụng &amp; Tiện ích &quot;Đáng từng đồng&quot;</a></nav>
+    <h1 id="kinh-nghiệm-chọn-nội-thất-vật-liệu-thiết-bị-đáng-từng-đồng">Kinh nghiệm chọn Nội thất, Vật liệu &amp; Thiết bị "Đáng từng đồng"</h1>
+<blockquote><p>Tài liệu tổng hợp kinh nghiệm thực tế từ chia sẻ <strong>sau 3 năm sử dụng thực tế</strong> để áp dụng ngay từ giai đoạn thiết kế kiến trúc, điện nước (M&amp;E) và mua sắm hoàn thiện cho <strong>Nhà Mới 2027</strong>.</p></blockquote>
+<hr>
+<h2 id="1-nguyên-tắc-chọn-đồ-vật-liệu-cần-né">1. Nguyên tắc chọn đồ &amp; Vật liệu cần NÉ</h2>
+<ol>
+<li><strong>Ưu tiên món dùng hằng ngày, ít phải bảo trì:</strong><ul>
+<li>Dành ngân sách tốt cho những tiện ích <strong>ngày nào cũng chạm vào / sử dụng</strong> (lọc nước tổng, robot lau dọn, máy rửa chén, nệm tốt, tủ bếp bền).</li>
+<li>Hạn chế đổ nhiều tiền vào các chi tiết trang trí chỉ đẹp lúc mới xây nhưng ít công năng hoặc nhanh chán; đồ decor có thể bổ sung dần sau khi vào ở.</li>
+</ul></li>
+<li><strong>NÉ tối đa bề mặt KÍNH trong sinh hoạt hằng ngày:</strong><ul>
+<li>Tránh các hạng mục kính dễ bám dấu vân tay, bụi, hơi nước và dầu mỡ gây mệt mỏi khi lau dọn: <strong>tủ lạnh mặt kính, tủ quần áo / tủ trưng bày cánh kính, cầu thang kính</strong>.</li>
+<li><strong>Tác động tới phương án thiết kế trước đó:</strong><ul>
+<li>Với tủ bếp: ưu tiên cánh Melamine / Laminate / Acrylic mờ chống vân tay hoặc gỗ sơn PU 2K thay cho phương án <strong>tủ bếp inox cánh kính</strong> từng gợi ý ban đầu.</li>
+<li>Với vách ngăn Khách – Bếp: ưu tiên <strong>vách lam gỗ / nhựa nano</strong> thay vì dùng mảng kính lớn.</li>
+<li>Với vách tắm đứng WC: cân nhắc giải pháp kính phủ chống bám cặn nano, rèm chống nước hoặc xây vách lửng kết hợp kính tối giản để giảm diện tích cần cọ rửa.</li>
+</ul></li>
+</ul></li>
+</ol>
+<hr>
+<h2 id="2-hoàn-thiện-trần-vách-nội-thất-gỗ-đá-nệm">2. Hoàn thiện, Trần Vách &amp; Nội thất Gỗ / Đá / Nệm</h2>
+<h3 id="a-trần-vách-xử-lý-nền-móng">A. Trần, vách &amp; xử lý nền móng</h3>
+<ul>
+<li><strong>Trần &amp; vách tivi bằng nhựa Nano (vân gỗ):</strong> Phản hồi thực tế sau sử dụng rất ưng — tạo cảm giác nhà ấm và sang như trần/vách gỗ thật nếu chọn đội thợ thi công khéo, dễ lau chùi và chống ẩm tốt (rất phù hợp khí hậu nóng ẩm và nhà cấp 4 mái bằng).</li>
+<li><strong>Diệt mối nền móng từ sớm:</strong> Nên xử lý chống mối nền móng bài bản trước khi làm nội thất gỗ (tuy tốn chi phí ban đầu nhưng yên tâm sử dụng lâu dài).</li>
+</ul>
+<h3 id="b-tủ-bếp-phụ-kiện-bếp">B. Tủ bếp &amp; Phụ kiện bếp</h3>
+<div class="table-wrap"><table><thead><tr>
+<th style="text-align:left">Hạng mục</th>
+<th style="text-align:left">Phương án khuyến nghị</th>
+<th style="text-align:left">Lưu ý thực tế</th>
+</tr></thead><tbody>
+<tr>
+<td style="text-align:left"><strong>Thùng tủ bếp dưới</strong></td>
+<td style="text-align:left"><strong>Nhựa đặc</strong> chất lượng tốt hoặc gỗ tự nhiên chịu nước (tràm / gỗ đỏ sơn PU 2K)</td>
+<td style="text-align:left">Khu vực chậu rửa bắt buộc dùng vật liệu chịu nước tuyệt đối để tránh ẩm mục.</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Thùng tủ trên &amp; Cánh tủ</strong></td>
+<td style="text-align:left"><strong>MDF lõi xanh chống ẩm</strong> phủ Melamine hoặc Laminate (tránh cánh kính bóng)</td>
+<td style="text-align:left">Bề mặt mờ dễ lau, không lộ vết tay như cánh kính.</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Nội thất phòng ngủ</strong></td>
+<td style="text-align:left">MDF lõi xanh chuẩn phát thải <strong>E1 / E0</strong> hoặc <strong>Plywood</strong></td>
+<td style="text-align:left"><strong>Ghi rõ tiêu chuẩn ván trong hợp đồng</strong> thi công để kiểm soát chất lượng và độ an toàn sức khỏe.</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Bản lề &amp; Ray kéo</strong></td>
+<td style="text-align:left">Hàng hãng (<strong>Hafele, Grob, Garis...</strong>), ray âm mở toàn phần có giảm chấn</td>
+<td style="text-align:left">Không tiết kiệm bằng inox gia công rẻ tiền vì mối hàn dễ rỉ sau vài năm.</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Phụ kiện NÊN làm</strong></td>
+<td style="text-align:left">Giá bát đĩa cố định; giá xoong nồi dạng kéo (gần bếp từ); ngăn kéo mỏng chia dao-thìa-đũa; giá gia vị cạnh bếp; kệ dao thớt gần chậu rửa; thùng rác âm tủ; tủ đồ khô cạnh tủ lạnh (nếu rộng)</td>
+<td style="text-align:left">Thiết kế theo luồng thao tác sơ chế → rửa → nấu để tránh bất tiện khi dùng.</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Phụ kiện CÓ THỂ bỏ qua</strong></td>
+<td style="text-align:left">Kệ góc xoay phức tạp, giá nâng hạ điện, kệ nhiều tầng khó vệ sinh</td>
+<td style="text-align:left">Ít khi dùng hết công năng, tốn chi phí và dễ hỏng cơ cấu nâng hạ.</td>
+</tr>
+</tbody></table></div>
+<h3 id="c-mặt-đá-bếp">C. Mặt đá bếp</h3>
+<ul>
+<li><strong>Ưu tiên 1 — Granite tự nhiên (Kim Sa Trung hoặc đá Ấn Độ, dày ~3 cm):</strong> Cứng, chịu nhiệt cao, băm chặt thoải mái, dễ vệ sinh và ít thấm ố.</li>
+<li><strong>Ưu tiên 2 — Quartz nhân tạo phân khúc trung–cao (Vicostone, Lamar):</strong> Thẩm mỹ hiện đại, nhiều màu sáng, ít thấm nhưng tránh đặt nồi quá nóng trực tiếp; nếu chọn đá trắng sáng cần lau sớm sau khi bám bẩn.</li>
+<li><strong>Tránh:</strong> Đá Marble tự nhiên (mềm, dễ thấm ố, trầy và bị axit ăn mòn).</li>
+</ul>
+<h3 id="d-giường-nệm-phòng-ngủ">D. Giường &amp; Nệm phòng ngủ</h3>
+<ul>
+<li><strong>Nệm cao su thiên nhiên Liên Á</strong> (hoặc mua/trải nghiệm tại <strong>Thế Giới Nệm</strong>, ưu tiên thay cho Dunlopillo): Phản hồi thực tế <strong>nằm êm, nâng đỡ cột sống, không bị đau lưng</strong> sau nhiều năm sử dụng — là khoản đầu tư cho giấc ngủ rất đáng tiền.</li>
+</ul>
+<hr>
+<h2 id="3-danh-sách-thiết-bị-gia-dụng-tiện-ích-đáng-từng-đồng">3. Danh sách Thiết bị Gia dụng &amp; Tiện ích "Đáng từng đồng"</h2>
+<div class="table-wrap"><table><thead><tr>
+<th style="text-align:left">Nhóm thiết bị</th>
+<th style="text-align:left">Thương hiệu / Dòng ưu tiên</th>
+<th style="text-align:left">Ghi chú kinh nghiệm thực tế</th>
+</tr></thead><tbody>
+<tr>
+<td style="text-align:left"><strong>Lọc nước đầu nguồn</strong></td>
+<td style="text-align:left"><strong>Máy lọc nước tổng</strong> (toàn nhà)</td>
+<td style="text-align:left">Món dùng mỗi ngày ít bảo trì nhất, bảo vệ thiết bị vệ sinh và nước sinh hoạt.</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Robot dọn dẹp</strong></td>
+<td style="text-align:left"><strong>Roborock</strong> (loại tự giặt giẻ)</td>
+<td style="text-align:left">Dùng hằng ngày, giải phóng sức lao động rõ rệt nhất.</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Hút bụi lau nhà cầm tay</strong></td>
+<td style="text-align:left"><strong>Tineco</strong> (chọn <strong>công suất càng cao càng tốt</strong>)</td>
+<td style="text-align:left">Xử lý nhanh các vết bẩn ướt/khô trong bếp và ngóc ngách.</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Máy rửa chén</strong></td>
+<td style="text-align:left"><strong>Toshiba</strong></td>
+<td style="text-align:left">Rất đáng tiền cho sinh hoạt gia đình hằng ngày.</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Tủ lạnh</strong></td>
+<td style="text-align:left"><strong>Samsung</strong></td>
+<td style="text-align:left">Trải nghiệm mới hài lòng hơn Hitachi; <strong>ưu tiên mặt kim loại/mờ, né mặt kính</strong> để khỏi lau dấu vân tay.</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Máy giặt</strong></td>
+<td style="text-align:left"><strong>Electrolux</strong></td>
+<td style="text-align:left">Bền, ổn định theo thói quen sử dụng lâu năm.</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Máy lạnh</strong></td>
+<td style="text-align:left"><strong>LG</strong></td>
+<td style="text-align:left">Hiện được đánh giá cao hơn Daikin về trải nghiệm sử dụng &amp; độ hài lòng.</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Quạt trần</strong></td>
+<td style="text-align:left"><strong>Mr. Vũ</strong></td>
+<td style="text-align:left">Thẩm mỹ đẹp, gió êm, bền.</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Quạt điện</strong></td>
+<td style="text-align:left"><strong>KDK</strong></td>
+<td style="text-align:left">Bền bỉ, vận hành êm.</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Bếp từ</strong></td>
+<td style="text-align:left"><strong>Bosch / Electrolux / Teka</strong> (2–3 vùng nấu)</td>
+<td style="text-align:left">Có khóa trẻ em, cảnh báo nhiệt dư, tự ngắt quá nhiệt, giới hạn công suất nếu cần.</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Máy hút mùi</strong></td>
+<td style="text-align:left"><strong>Panasonic / Teka / Bosch</strong> (loại áp tường)</td>
+<td style="text-align:left">Ưu tiên loại <strong>hút xả trực tiếp ra ngoài</strong> thay vì chỉ lọc tuần hoàn; lưu ý kiểm tra độ ồn &amp; lực hút thực tế (một số dòng Bosch có phản hồi công suất yếu/ồn).</td>
+</tr>
+</tbody></table></div>
+  </article>
+  <footer class="doc-foot">
+    Bản tham khảo công năng &amp; góp ý kỹ thuật (không cấp quyền sao chép hay tải bản vẽ gốc) — Dữ liệu riêng tư lưu nội bộ.
+  </footer>
+</main>
+<button type="button" id="to-top" aria-label="Lên đầu trang" title="Lên đầu trang">↑ Đầu trang</button>
+<script>(function(){var b=document.getElementById("to-top");if(!b)return;window.addEventListener("scroll",function(){b.classList.toggle("show",window.scrollY>260);},{passive:true});b.addEventListener("click",function(){window.scrollTo({top:0,behavior:"smooth"});});})();</script>
+<script>(function(){["contextmenu","copy","cut","selectstart"].forEach(function(ev){document.addEventListener(ev,function(e){e.preventDefault();});});document.addEventListener("keydown",function(e){if((e.ctrlKey||e.metaKey)&&["c","x","s","p","u","a"].indexOf((e.key||"").toLowerCase())>=0)e.preventDefault();});})();</script>
+<script>
+(function(){
+  var bar = document.getElementById("chk-bar");
+  if (!bar) return;
+  var boxes = Array.prototype.slice.call(document.querySelectorAll("input[data-chk-id]"));
+  var stat = document.getElementById("chk-stat"), fill = document.getElementById("chk-fill");
+  function load() {
+    try { return JSON.parse(localStorage.getItem("mdh2027_chk") || "{}"); } catch (e) { return {}; }
+  }
+  function save(data) {
+    try { localStorage.setItem("mdh2027_chk", JSON.stringify(data)); } catch (e) {}
+  }
+  function refresh() {
+    var done = boxes.filter(function(b){ return b.checked; }).length;
+    if (stat) stat.textContent = done + " / " + boxes.length + " hạng mục";
+    if (fill) fill.style.width = (boxes.length ? Math.round(done * 100 / boxes.length) : 0) + "%";
+  }
+  var saved = load();
+  boxes.forEach(function(b) {
+    var id = b.getAttribute("data-chk-id");
+    if (Object.prototype.hasOwnProperty.call(saved, id)) b.checked = !!saved[id];
+    b.addEventListener("change", function() {
+      var cur = load();
+      cur[id] = b.checked;
+      save(cur);
+      refresh();
+    });
+  });
+  var reset = document.getElementById("chk-reset");
+  if (reset) reset.addEventListener("click", function() {
+    boxes.forEach(function(b){ b.checked = false; });
+    save({});
+    refresh();
+  });
+  refresh();
+})();
+</script>
+</body>
+</html>

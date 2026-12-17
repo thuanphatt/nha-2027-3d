@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+<title>Sơ đồ Điện, Nước &amp; Máy lạnh (M&amp;E) — Nhà Mới 2027</title>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<style>
+  :root { --ink:#1f2328; --muted:#5d6670; --bg:#f5f4f0; --card:#ffffff; --line:#dfe3e8;
+    --accent:#23506b; --soft:#edf3f7; --warn:#fff8e6; }
+  * { box-sizing:border-box; }
+  html, body { margin:0; padding:0; background:var(--bg); color:var(--ink);
+    font-family:"Segoe UI",system-ui,-apple-system,Arial,sans-serif; line-height:1.6; }
+  .topbar { position:sticky; top:0; z-index:20; background:rgba(255,255,255,0.96);
+    backdrop-filter:blur(8px); border-bottom:1px solid var(--line); padding:8px 14px; }
+  .topbar-inner { max-width:1020px; margin:0 auto; display:flex; align-items:center;
+    gap:8px; flex-wrap:wrap; justify-content:space-between; }
+  .nav-group { display:flex; align-items:center; gap:6px; flex-wrap:wrap; }
+  .nav-group a, .print-btn { font:inherit; font-size:12.5px; font-weight:500; text-decoration:none;
+    color:var(--ink); background:#fff; border:1px solid var(--line); border-radius:8px;
+    padding:5px 10px; cursor:pointer; transition:border-color .15s,background .15s,color .15s; }
+  .nav-group a:hover, .print-btn:hover { border-color:var(--accent); color:var(--accent); }
+  .nav-group a.primary { background:var(--accent); color:#fff; border-color:var(--accent); font-weight:600; }
+  .nav-group a.mep-go { background:#e8f4fa; color:#0d4766; border-color:#b5d7ea; font-weight:600; }
+  .nav-group a.on { background:#1f2328; color:#fff; border-color:#1f2328; }
+  main { max-width:1020px; margin:16px auto 40px; padding:0 12px; }
+  article { background:var(--card); border:1px solid var(--line); border-radius:14px;
+    padding:24px 28px; box-shadow:0 2px 12px rgba(0,0,0,0.04); }
+  h1 { margin:0 0 12px; font-size:24px; line-height:1.25; color:#132a3a; }
+  h2 { margin:26px 0 10px; font-size:18px; color:var(--accent); padding-top:10px;
+    border-top:1px solid #eef1f4; scroll-margin-top:68px; }
+  h3 { margin:18px 0 8px; font-size:15.5px; color:#2b3640; }
+  p { margin:8px 0 12px; }
+  a { color:#1b5c85; }
+  code { font-family:Consolas,"Courier New",monospace; font-size:0.9em; background:#f2f4f7;
+    padding:1px 5px; border-radius:5px; color:#0f3850; }
+  blockquote { margin:12px 0 16px; padding:10px 14px; background:var(--soft);
+    border-left:4px solid var(--accent); border-radius:0 8px 8px 0; font-size:14px; }
+  blockquote p { margin:0; }
+  hr { border:0; border-top:1px solid var(--line); margin:20px 0; }
+  ul, ol { margin:8px 0 14px; padding-left:22px; }
+  li { margin:5px 0; }
+  .toc { display:flex; flex-wrap:wrap; align-items:center; gap:6px; margin:12px 0 18px;
+    padding:10px 12px; background:#f8fafb; border:1px solid var(--line); border-radius:10px; }
+  .toc span { font-size:12px; font-weight:600; color:var(--muted); margin-right:4px; }
+  .toc a { font-size:12px; text-decoration:none; background:#fff; border:1px solid var(--line);
+    color:var(--ink); padding:3px 9px; border-radius:999px; }
+  .toc a:hover { border-color:var(--accent); color:var(--accent); }
+  .table-wrap { overflow-x:auto; margin:12px 0 18px; border:1px solid var(--line); border-radius:10px; }
+  table { width:100%; border-collapse:collapse; font-size:13.5px; min-width:560px; }
+  th, td { padding:8px 10px; border-bottom:1px solid #eceff3; vertical-align:top; }
+  th { background:#f3f6f9; color:#1f2f3d; font-weight:600; }
+  tr:last-child td { border-bottom:0; }
+  .diagram { margin:14px 0 18px; padding:14px; background:#f8fbfd; border:1px solid #d5e4ee;
+    border-radius:12px; }
+  .diag-spine { display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin-bottom:10px; }
+  .diag-node { padding:8px 12px; border-radius:9px; font-size:12.5px; font-weight:600;
+    background:#fff; border:1.5px solid var(--accent); color:#132a3a; line-height:1.35; }
+  .diag-root { background:#eef5fa; }
+  .diag-hub { background:var(--accent); color:#fff; flex:1 1 240px; }
+  .diag-arrow { font-weight:700; color:var(--accent); font-size:16px; }
+  .diag-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:8px; }
+  .diag-branch { background:#fff; border:1px solid #c9dce8; border-left:4px solid #1e88e5;
+    border-radius:8px; padding:7px 10px; font-size:12.5px; line-height:1.4; }
+  .diag-always { border-left-color:#d32f2f; background:#fff8f8; }
+  .diag-drain-row { margin-top:10px; padding-top:10px; border-top:1px dashed #b9cfe0;
+    display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:8px; }
+  .diag-cond { background:#eefaf9; border:1px solid #a8dcd7; border-left:4px solid #00acc1;
+    border-radius:8px; padding:8px 10px; font-size:12.5px; }
+  .diag-drain { background:#f0f8f1; border:1px solid #b5dbb9; border-left:4px solid #2e7d32;
+    border-radius:8px; padding:8px 10px; font-size:12.5px; font-weight:600; }
+  .chk-bar { display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap;
+    margin:12px 0 18px; padding:12px 14px; background:var(--soft); border:1px solid #c8dae6; border-radius:10px; }
+  .chk-bar b { font-size:13.5px; }
+  .chk-bar span { font-size:13px; color:var(--accent); font-weight:600; }
+  .chk-track { width:220px; max-width:100%; height:7px; background:#d8e3ec; border-radius:999px; margin-top:6px; overflow:hidden; }
+  #chk-fill { height:100%; width:0%; background:#2e7d32; transition:width .2s; }
+  #chk-reset { font:inherit; font-size:12px; padding:5px 10px; border-radius:8px; border:1px solid var(--line);
+    background:#fff; cursor:pointer; color:var(--muted); }
+  #chk-reset:hover { border-color:var(--accent); color:var(--accent); }
+  .chk-li { list-style:none; margin-left:-18px; }
+  .chk { display:flex; align-items:flex-start; gap:8px; cursor:pointer; padding:2px 0; }
+  .chk input { width:17px; height:17px; margin-top:3px; flex:0 0 auto; accent-color:var(--accent); cursor:pointer; }
+  .chk input:checked + span { color:#4b5563; text-decoration:line-through; }
+  footer.doc-foot { margin-top:16px; text-align:center; font-size:12px; color:var(--muted); }
+  @media (max-width:640px) {
+    article { padding:16px 14px; border-radius:10px; }
+    h1 { font-size:19px; } h2 { font-size:16px; }
+    .nav-group a, .print-btn { font-size:11.5px; padding:4px 8px; }
+  }
+  article { user-select:none; -webkit-user-select:none; }
+  @media print { body { display:none !important; } }
+  html.in-drawer .topbar { display:none; }
+  html.in-drawer main { margin-top:10px; }
+  .nav-group { flex-wrap:nowrap; overflow-x:auto; -webkit-overflow-scrolling:touch; max-width:100%; }
+  .nav-group a { white-space:nowrap; flex:0 0 auto; }
+  #to-top { position:fixed; right:16px; bottom:16px; z-index:30; opacity:0; pointer-events:none; font:inherit; font-size:12px; font-weight:600; padding:8px 12px; border-radius:999px; border:1px solid var(--accent); background:var(--accent); color:#fff; cursor:pointer; box-shadow:0 4px 14px rgba(0,0,0,0.2); transition:opacity .2s, transform .2s; transform:translateY(8px); }
+  #to-top.show { opacity:1; pointer-events:auto; transform:translateY(0); }
+</style>
+<script>if(window.self!==window.top)document.documentElement.classList.add("in-drawer");</script>
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <nav class="nav-group" aria-label="Quay lại 3D và chuyển tài liệu">
+      <a href="../index.html" class="primary">← Mô hình 3D</a>
+      
+      <a href="ban-ve-2d.html">📐 Bản vẽ 2D</a><a href="dien-nuoc-may-lanh.html" class="on">⚡ Điện &amp; Lạnh</a><a href="dac-ta-thiet-ke.html">🏠 Công năng</a><a href="checklist-thi-cong.html">✅ Checklist</a><a href="vat-lieu-thiet-bi.html">🛠️ Vật liệu</a>
+    </nav>
+    
+  </div>
+</header>
+<main>
+  <article>
+    
+    <nav class="toc" aria-label="Mục lục nhanh"><span>Mục lục:</span><a href="#1-nguyên-tắc-chung-cao-độ-chuẩn-tại-công-trình">1. Nguyên tắc chung &amp; Cao độ chuẩn tại công trình</a><a href="#2-sơ-đồ-trục-điện-lực-cấpthoát-nước-toàn-nhà">2. Sơ đồ Trục Điện lực &amp; Cấp–Thoát nước toàn nhà</a><a href="#3-bảng-phân-lộ-aptomat-tiết-diện-dây-1824-module">3. Bảng Phân lộ Aptomat &amp; Tiết diện Dây (18–24 module)</a><a href="#4-quy-hoạch-4-máy-lạnh-lg-kỹ-thuật-giấu-cục-nóng-thoát-ngưng-tinh-tế-revision-i">4. Quy hoạch 4 Máy lạnh LG, Kỹ thuật Giấu Cục nóng &amp; Thoát Ngưng Tinh tế (Revision I)</a><a href="#5-quy-hoạch-hệ-tủ-bếp-trên-kịch-trần-thiết-bị-gia-dụng-chủ-chốt-revision-i">5. Quy hoạch Hệ Tủ bếp Trên kịch trần &amp; Thiết bị Gia dụng chủ chốt (Revision I)</a><a href="#6-bảng-chi-tiết-ổ-cắm-công-tắc-lan-thiết-bị-theo-từng-phòng-chuẩn-pa-1-revision-i">6. Bảng Chi tiết Ổ cắm, Công tắc, LAN &amp; Thiết bị theo từng Phòng (Chuẩn PA 1 — Revision I)</a><a href="#7-tổng-hợp-khác-biệt-theo-4-phương-án-pa-1-pa-2-pa-3-pa-4">7. Tổng hợp Khác biệt theo 4 Phương án (PA 1 · PA 2 · PA 3 · PA 4)</a><a href="#8-xem-trực-quan-tủ-bếp-trên-lớp-điện-máy-lạnh-trên-mô-hình-3d">8. Xem trực quan Tủ bếp trên &amp; Lớp Điện &amp; Máy lạnh trên Mô hình 3D</a></nav>
+    <h1 id="quy-hoạch-điện-nước-máy-lạnh-điện-nhẹ-me-my-dream-home-2027">Quy hoạch Điện, Nước, Máy lạnh &amp; Điện nhẹ (M&amp;E) — My Dream Home 2027</h1>
+<blockquote><p><strong>Trạng thái tài liệu:</strong> <strong>Thiết kế sơ bộ (Concept stage)</strong> đồng bộ <strong>Revision K</strong> (áp dụng cho cả 4 phương án <strong>PA 1 · Gỗ ấm</strong>, <strong>PA 2 · Japandi</strong>, <strong>PA 3 · Tối giản Xám</strong> và <strong>PA 4 · Mái dốc</strong>).<br><strong>Điểm mới Revision K:</strong> Dịch cửa sổ Đông phòng Master về cạnh giường ngủ (<code>[20,10..21,70]</code> / PA 4 <code>[19,60..21,20]</code>) để tạo mảng tường đặc hoàn chỉnh sau <strong>bàn làm việc <code>1,60 m</code> (Laptop Desk Setup + vách lam gỗ dọc + đèn LED ấm)</strong>, vừa chống chói màn hình vừa đặt gọn thêm ổ cắm mặt bàn <code>+0,88 m</code> đồng bộ cùng ổ gầm bàn <code>+0,30 m</code>. Kế thừa trọn bộ Rev J: <strong>Phòng <code>Giặt phơi</code> có mái che (<code>8,66 m²</code>)</strong>, <strong><code>Sân sau</code> phơi nắng</strong>, cách ly mùi <code>WC Master</code> (<code>Ø100</code>), <strong>tủ bếp trên kịch trần (né kính)</strong>, 2 quạt trần Mr. Vũ PK &amp; Bàn ăn, <strong>giấu 100% cục nóng ngoài nhà</strong>, và <strong>thoát ngưng âm 100% có bẫy U</strong>.<br><strong>Nguyên tắc an toàn:</strong> Các thông số tiết diện dây, dòng cắt Aptomat (MCB/RCBO), chống sét lan truyền (SPD) và tiếp địa dưới đây là cơ sở quy hoạch công năng — <strong>khi thi công năm 2027 bắt buộc phải được kỹ sư/thợ điện nước có chuyên môn kiểm tra tải thực tế và lập bản vẽ kỹ thuật thi công chính thức</strong>.</p></blockquote>
+<hr>
+<h2 id="1-nguyên-tắc-chung-cao-độ-chuẩn-tại-công-trình">1. Nguyên tắc chung &amp; Cao độ chuẩn tại công trình</h2>
+<ol>
+<li><strong>Tận dụng khoang trần kỹ thuật (<code>0,30–0,35 m</code>):</strong> Chiều cao thông thủy thô <code>3,30 m</code>, đóng <strong>trần nhựa nano vân gỗ</strong> xuống hoàn thiện <code>+2,95 .. +3,00 m</code>. Toàn bộ ống gen dây nguồn, dây mạng Cat6, ống đồng máy lạnh và ống thoát mùi hút bếp đi âm gọn trong khoang trần trên khung xương nhựa nano.</li>
+<li><strong>Tiếp địa an toàn bắt buộc (<code>R ≤ 4 Ω</code>):</strong> Đóng <strong>cọc tiếp địa đồng D16 dài 2,4 m</strong> tại vùng đất ẩm sân trước/sân sau (trước khi cán nền), kéo dây nối đất <code>PE (vàng–xanh)</code> về thanh cái tiếp địa trong <strong>tủ điện trung tâm</strong> và cấp đủ 3 dây (<code>Pha + Trung tính + Tiếp địa</code>) cho: <strong>bếp từ, máy nước nóng, máy rửa chén Toshiba, tủ lạnh Samsung, máy giặt Electrolux, lọc nước tổng, máy lọc RO và toàn bộ ổ cắm 3 chấu</strong>.</li>
+<li><strong>3 Phòng ngủ KHÔNG lắp quạt trần:</strong> Phòng ngủ 2, Phòng ngủ 3 và Master dùng trần nhựa nano phẳng kết hợp máy lạnh LG + ổ cắm sẵn cho quạt đứng/quạt lửng KDK nếu cần (giúp trần phòng ngủ thoáng cao, không chớp bóng đèn, tiết kiệm 3 ty treo và chi phí 3 quạt). Chỉ lắp <strong>2 quạt trần Mr. Vũ</strong> ở <strong>Phòng khách</strong> và <strong>Bàn ăn</strong>.</li>
+<li><strong>Hồ sơ hoàn công âm tường:</strong> <strong>BẮT BUỘC chụp ảnh đủ 4 mặt tường từng phòng + quay video lộ trình ống điện, ống nước, ống đồng</strong> trước khi tô trát và đóng trần nhựa nano để sau này khoan treo đồ không phạm vào đường ống.</li>
+</ol>
+<h3 id="bảng-quy-chuẩn-cao-độ-lắp-đặt-tính-từ-mặt-gạch-hoàn-thiện-000">Bảng quy chuẩn cao độ lắp đặt (tính từ mặt gạch hoàn thiện <code>±0,00</code>)</h3>
+<div class="table-wrap"><table><thead><tr>
+<th style="text-align:left">Hạng mục</th>
+<th style="text-align:center">Cao độ chuẩn</th>
+<th style="text-align:left">Ghi chú thực tế</th>
+</tr></thead><tbody>
+<tr>
+<td style="text-align:left"><strong>Ổ cắm dưới gầm bàn làm việc / học</strong></td>
+<td style="text-align:center"><strong><code>+0,30 m</code></strong></td>
+<td style="text-align:left">Đặt <strong>giữa khoang để chân dưới gầm bàn</strong> (né hộc tủ kéo bên hông <code>0..0,44 m</code>), kết hợp <strong>nắp luồn dây mặt bàn &amp; máng thu dây dưới gầm bàn</strong></td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Ổ dưới kệ TV, dưới chậu rửa, Roborock, vòi rửa WC</strong></td>
+<td style="text-align:center"><code>+0,35 .. +0,45 m</code></td>
+<td style="text-align:left">Kệ TV có ống gen âm vách nano dẫn lên sau TV (<code>+1,15 m</code>); dưới chậu rửa có <strong>lọc RO + Toshiba</strong>; cạnh bồn cầu dùng ổ <strong>IP44</strong> chờ nắp rửa điện tử</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Ổ cắm &amp; công tắc đầu giường (3 PN)</strong></td>
+<td style="text-align:center"><code>+0,65 m</code></td>
+<td style="text-align:left">Nằm gọn trên mặt tap đầu giường (<code>0,52 m</code>), công tắc 2 chiều tắt/mở đèn phòng ngay tại giường</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Ổ cắm bàn trang điểm (<code>Trang điểm</code>)</strong></td>
+<td style="text-align:center"><code>+0,90 m</code></td>
+<td style="text-align:left">Cao hơn mặt bàn (<code>0,75 m</code>) <code>15 cm</code>, tiện cắm máy sấy tóc / máy uốn / đèn gương LED</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Công tắc đèn, ổ cắm mặt bếp &amp; quầy khô</strong></td>
+<td style="text-align:center"><code>+1,15 .. +1,20 m</code></td>
+<td style="text-align:left">Mặt bàn bếp cao <code>+1,15 m</code>, khu ướt/ngoài trời dùng <strong>nắp che <code>IP44/IP55</code></strong></td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Đầu chờ Hút mùi âm &amp; Máy nước nóng</strong></td>
+<td style="text-align:center"><code>+2,05 .. +2,25 m</code></td>
+<td style="text-align:left">Hút mùi giấu gọn bên trong tủ bếp trên; bình nước nóng trên cao khu tắm</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Dàn lạnh Máy lạnh LG Inverter</strong></td>
+<td style="text-align:center"><code>+2,55 .. +2,65 m</code> (đáy)</td>
+<td style="text-align:left">Cách trần nhựa nano (<code>2,95–3,00 m</code>) tối thiểu <code>15–20 cm</code>; đặt ở tường có <strong>nền trống 100% bên dưới để dễ bắc thang xịt rửa</strong> <em>(trên mô hình 3D hiển thị ở <code>+2,16 m</code> để nằm dưới mặt cắt xem nội thất <code>2,40 m</code>)</em></td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Móc ty thép Quạt trần Mr. Vũ (2 vị trí)</strong></td>
+<td style="text-align:center">Cốt mái <code>3,30 m</code></td>
+<td style="text-align:left">Chỉ bắn ty thép xuyên sàn/xà gồ tại <strong>Phòng khách &amp; Bàn ăn</strong> trước khi đóng trần nhựa nano</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h2 id="2-sơ-đồ-trục-điện-lực-cấpthoát-nước-toàn-nhà">2. Sơ đồ Trục Điện lực &amp; Cấp–Thoát nước toàn nhà</h2>
+<div class="diagram">
+<div class="diag-spine">
+<div class="diag-node diag-root">Công tơ EVN<br>(Đầu đất sân trước)</div>
+<div class="diag-arrow" aria-hidden="true">→</div>
+<div class="diag-node diag-hub">Tủ điện phân lộ<br>CB Tổng 50-63A + Chống sét SPD</div>
+</div>
+<div class="diag-grid">
+<div class="diag-branch">Lộ 1: Bếp từ<br>RCBO 32A · Dây 4-6mm²</div>
+<div class="diag-branch">Lộ 2: Nước nóng Tắm chung<br>RCBO 20A/30mA · Dây 4mm²</div>
+<div class="diag-branch">Lộ 3a-3d: 4 Máy lạnh LG<br>4 MCB riêng 16A-20A</div>
+<div class="diag-branch">Lộ 4: Chạy liên tục<br>Tủ lạnh Samsung</div>
+<div class="diag-branch">Lộ 5a-5b: Bếp &amp; Gia dụng<br>Mặt bếp · Toshiba · Lọc RO · Roborock</div>
+<div class="diag-branch">Lộ 6a-6b: Ổ cắm Sinh hoạt<br>PK · Dưới gầm bàn 1m6 Master · 3 PN · Tineco</div>
+<div class="diag-branch">Lộ 7: Khu ướt &amp; Ngoài trời IP55<br>Lọc tổng · Bơm rửa sân · 2 WC · Electrolux</div>
+<div class="diag-branch">Lộ 8a-8b: Đèn &amp; 2 Quạt Mr. Vũ<br>Dây 1,5mm² (Chỉ quạt trần PK &amp; Bàn ăn)</div>
+</div>
+</div>
+<div class="diagram">
+<div class="diag-spine">
+<div class="diag-node diag-root">Đồng hồ nước sân trước</div>
+<div class="diag-arrow" aria-hidden="true">→</div>
+<div class="diag-node diag-root">Lọc nước tổng (Góc khoang xe máy Tây)<br>Van Bypass 3 ngả + Ống xả sục rửa + IP55</div>
+<div class="diag-arrow" aria-hidden="true">→</div>
+<div class="diag-node diag-hub">Trục cấp nước chính PPR Ø25-32 chạy thẳng dọc biên TÂY</div>
+</div>
+<div class="diag-grid">
+<div class="diag-branch">Nhánh Bếp: Chậu rửa · Lọc RO · Máy rửa chén Toshiba · Dock Roborock</div>
+<div class="diag-branch">WC chung: Bồn cầu · Lavabo</div>
+<div class="diag-branch">Tắm chung: Sen tắm · Bình nước nóng<br>(+ Nhánh nước nóng NLMT mái)</div>
+<div class="diag-branch">WC Master: Bồn cầu · Lavabo · Quạt hút âm trần Ø100</div>
+<div class="diag-branch">Phòng Giặt phơi (8,66 m²) &amp; Sân sau:<br>Electrolux + Sấy · Chậu giặt tay · Vòi rửa sân</div>
+</div>
+<div class="diag-drain-row">
+<div class="diag-cond">Thoát nước ngưng 4 Máy lạnh LG (100% âm + dốc &gt;= 2% + Bẫy chữ U):<br>AC-1 xuống trục hành lang · AC-2 xuống thoát Roborock/WC<br>AC-3 xuống trục Tây/Tắm · AC-4 xuyên 15cm vào WC Master</div>
+<div class="diag-drain">Trục thoát nước biên TÂY<br>(Tách nước mưa / nước xám / nước đen)<br>+ Van 1 chiều chống triều cường</div>
+</div>
+</div>
+<hr>
+<h2 id="3-bảng-phân-lộ-aptomat-tiết-diện-dây-1824-module">3. Bảng Phân lộ Aptomat &amp; Tiết diện Dây (18–24 module)</h2>
+<div class="table-wrap"><table><thead><tr>
+<th style="text-align:center">Ký hiệu lộ</th>
+<th style="text-align:left">Thiết bị / Khu vực phụ trách</th>
+<th style="text-align:left">Bảo vệ đề xuất (tham khảo)</th>
+<th style="text-align:left">Tiết diện dây đồng</th>
+<th style="text-align:left">Ghi chú vận hành thực tế</th>
+</tr></thead><tbody>
+<tr>
+<td style="text-align:center"><strong>Tổng + SPD</strong></td>
+<td style="text-align:left">Nguồn vào chính + Chống sét lan truyền</td>
+<td style="text-align:left"><code>MCB 2P 50A–63A</code> + <code>SPD Type 2</code></td>
+<td style="text-align:left"><code>2×10 mm²</code> + Tiếp địa</td>
+<td style="text-align:left">Giảm rủi ro sét đánh lan truyền mùa mưa giông</td>
+</tr>
+<tr>
+<td style="text-align:center"><strong>Lộ 1</strong></td>
+<td style="text-align:left"><strong>Bếp từ (Bosch / Electrolux / Teka)</strong></td>
+<td style="text-align:left"><code>RCBO 2P 32A / 30mA</code></td>
+<td style="text-align:left"><code>2×4,0–6,0 mm² + PE 4,0</code></td>
+<td style="text-align:left">Kéo thẳng riêng về hộp chờ âm dưới khoang bếp từ</td>
+</tr>
+<tr>
+<td style="text-align:center"><strong>Lộ 2</strong></td>
+<td style="text-align:left"><strong>Máy nước nóng (<code>Tắm chung</code>)</strong></td>
+<td style="text-align:left"><code>RCBO 2P 20A / 30mA</code> <em>(25A nếu trực tiếp)</em></td>
+<td style="text-align:left"><code>2×4,0 mm² + PE 2,5</code></td>
+<td style="text-align:left">Kéo sẵn kể cả khi kết hợp bình nước nóng năng lượng mặt trời</td>
+</tr>
+<tr>
+<td style="text-align:center"><strong>Lộ 3a</strong></td>
+<td style="text-align:left"><strong>AC-1 · Máy lạnh LG PK + Bếp</strong> (<code>2,0–2,5 HP</code>)</td>
+<td style="text-align:left"><code>MCB 2P 20A</code></td>
+<td style="text-align:left"><code>2×2,5–4,0 mm² + PE</code></td>
+<td style="text-align:left">Kéo từ tủ điện lên trần về dàn lạnh tường Bắc Bếp</td>
+</tr>
+<tr>
+<td style="text-align:center"><strong>Lộ 3b</strong></td>
+<td style="text-align:left"><strong>AC-2 · Máy lạnh LG Phòng ngủ 2</strong> (<code>1,0 HP</code>)</td>
+<td style="text-align:left"><code>MCB 2P 16A</code></td>
+<td style="text-align:left"><code>2×2,5 mm² + PE 2,5</code></td>
+<td style="text-align:left">Kéo thẳng từ tủ điện lên trần về dàn lạnh</td>
+</tr>
+<tr>
+<td style="text-align:center"><strong>Lộ 3c</strong></td>
+<td style="text-align:left"><strong>AC-3 · Máy lạnh LG Phòng ngủ 3</strong> (<code>1,0 HP</code>)</td>
+<td style="text-align:left"><code>MCB 2P 16A</code></td>
+<td style="text-align:left"><code>2×2,5 mm² + PE 2,5</code></td>
+<td style="text-align:left">Kéo thẳng từ tủ điện lên trần về dàn lạnh</td>
+</tr>
+<tr>
+<td style="text-align:center"><strong>Lộ 3d</strong></td>
+<td style="text-align:left"><strong>AC-4 · Máy lạnh LG Master</strong> (<code>1,5 HP</code>)</td>
+<td style="text-align:left"><code>MCB 2P 16A</code></td>
+<td style="text-align:left"><code>2×2,5 mm² + PE 2,5</code></td>
+<td style="text-align:left">Kéo thẳng từ tủ điện lên trần về dàn lạnh</td>
+</tr>
+<tr>
+<td style="text-align:center"><strong>Lộ 4 (Chạy liên tục)</strong></td>
+<td style="text-align:left"><strong>Tủ lạnh Samsung (ngăn chạy riêng)</strong></td>
+<td style="text-align:left"><code>MCB 16A</code> <em>(tuyến riêng)</em></td>
+<td style="text-align:left"><code>2×2,5 mm² + PE 2,5</code></td>
+<td style="text-align:left">Tách nhánh riêng giúp ngắt các lộ khác an toàn khi đi vắng</td>
+</tr>
+<tr>
+<td style="text-align:center"><strong>Lộ 5a</strong></td>
+<td style="text-align:left"><strong>Mặt bếp, Quầy gia dụng khô, Bàn ăn (+ Đảo PA 2)</strong></td>
+<td style="text-align:left"><code>RCBO 20A / 30mA</code></td>
+<td style="text-align:left"><code>2×2,5 mm² + PE 2,5</code></td>
+<td style="text-align:left">Nồi cơm điện, ấm siêu tốc, nồi chiên đặt gọn dưới tủ trên tường Bắc Bếp</td>
+</tr>
+<tr>
+<td style="text-align:center"><strong>Lộ 5b</strong></td>
+<td style="text-align:left"><strong>Máy rửa chén Toshiba + Lọc RO + Hút mùi + Roborock</strong></td>
+<td style="text-align:left"><code>RCBO 20A / 30mA</code></td>
+<td style="text-align:left"><code>2×2,5 mm² + PE 2,5</code></td>
+<td style="text-align:left">Toàn bộ khu kỹ thuật bếp &amp; robot giặt giẻ</td>
+</tr>
+<tr>
+<td style="text-align:center"><strong>Lộ 6a</strong></td>
+<td style="text-align:left"><strong>Ổ cắm PK + Hành lang + PN 2</strong></td>
+<td style="text-align:left"><code>RCBO 20A / 30mA</code></td>
+<td style="text-align:left"><code>2×2,5 mm² + PE 2,5</code></td>
+<td style="text-align:left">Kệ TV giấu dây, sofa, dưới gầm bàn PN 2, đầu giường, sạc Tineco</td>
+</tr>
+<tr>
+<td style="text-align:center"><strong>Lộ 6b</strong></td>
+<td style="text-align:left"><strong>Ổ cắm PN 3 + Master (gầm bàn 1m6) + Trang điểm + Gấp đồ</strong></td>
+<td style="text-align:left"><code>RCBO 20A / 30mA</code></td>
+<td style="text-align:left"><code>2×2,5 mm² + PE 2,5</code></td>
+<td style="text-align:left">Cụm 6 ổ dưới gầm bàn 1m6 Master, bàn học PN 3, Trang điểm, bàn ủi <code>Giặt phơi</code></td>
+</tr>
+<tr>
+<td style="text-align:center"><strong>Lộ 7</strong></td>
+<td style="text-align:left"><strong>Khu ướt &amp; Ngoài trời (<code>IP44/IP55</code>)</strong></td>
+<td style="text-align:left"><code>RCBO 20A / 30mA</code></td>
+<td style="text-align:left"><code>2×2,5 mm² + PE 2,5</code></td>
+<td style="text-align:left">Lọc tổng, sạc xe sân trước, 2 WC (<code>rửa điện tử</code>), <strong>Electrolux + chờ sấy <code>Giặt phơi</code></strong></td>
+</tr>
+<tr>
+<td style="text-align:center"><strong>Lộ 8a &amp; 8b</strong></td>
+<td style="text-align:left"><strong>Chiếu sáng &amp; 2 Quạt trần Mr. Vũ (PK + Bàn ăn)</strong></td>
+<td style="text-align:left"><code>2 × MCB 10A</code> (Trước &amp; Sau)</td>
+<td style="text-align:left"><code>2×1,5 mm²</code></td>
+<td style="text-align:left">Đèn &amp; 2 quạt trần tách khỏi ổ cắm để mất ổ cắm không bị tối nhà</td>
+</tr>
+<tr>
+<td style="text-align:center"><strong>Lộ 9</strong></td>
+<td style="text-align:left"><strong>2–4 khe dự phòng</strong></td>
+<td style="text-align:left">Chờ sẵn trong tủ <code>Tủ điện</code></td>
+<td style="text-align:left">—</td>
+<td style="text-align:left">Dự phòng máy sấy Sân sau, máy lạnh phụ Bếp/Ăn hoặc cổng tự động</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h2 id="4-quy-hoạch-4-máy-lạnh-lg-kỹ-thuật-giấu-cục-nóng-thoát-ngưng-tinh-tế-revision-i">4. Quy hoạch 4 Máy lạnh LG, Kỹ thuật Giấu Cục nóng &amp; Thoát Ngưng Tinh tế <em>(Revision I)</em></h2>
+<h3 id="a-4-vị-trí-dàn-lạnh-lg-tối-ưu-lượng-lạnh-dễ-vệ-sinh-xịt-rửa">A. 4 Vị trí Dàn lạnh LG tối ưu Lượng lạnh &amp; Dễ vệ sinh xịt rửa</h3>
+<div class="table-wrap"><table><thead><tr>
+<th style="text-align:left">Mã</th>
+<th style="text-align:left">Không gian &amp; Công suất</th>
+<th style="text-align:left">Vị trí tường treo <em>(PA 1/2/3)</em></th>
+<th style="text-align:left">Vị trí <em>(PA 4 Mái dốc)</em></th>
+<th style="text-align:left">Vì sao tối ưu cả Lượng lạnh lẫn Vệ sinh xịt rửa?</th>
+</tr></thead><tbody>
+<tr>
+<td style="text-align:left"><strong>AC-1</strong></td>
+<td style="text-align:left"><strong>Phòng khách + Bếp/Ăn</strong> · <strong><code>2,0 HP</code></strong> <em>(PA 2: <code>2,5 HP</code>)</em></td>
+<td style="text-align:left"><strong>Tường Bắc Bếp</strong> (<code>x = 2,00 m</code>, <code>y = 10,70 m</code> / PA 2 <code>11,50 m</code>), <strong>thổi Nam</strong></td>
+<td style="text-align:left">Giống PA 1 (<code>x = 2,00, y = 10,70 m</code>, thổi Nam)</td>
+<td style="text-align:left"><strong>1)</strong> Thổi dọc theo trục mở rộng <code>2,20 m</code> làm mát đồng đều Bàn ăn + Phòng khách, <strong>né hoàn toàn vách Bàn thờ</strong>.<br><strong>2)</strong> <strong>Không treo trên Sofa/TV/rèm</strong>, dưới máy là nền gạch trống hoàn toàn: khi xịt rửa định kỳ chỉ cần dựng thang chữ A và treo bạt hứng nước sạch sẽ, <strong>không phải che tủ/dời sofa</strong>!</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>AC-2</strong></td>
+<td style="text-align:left"><strong>Phòng ngủ 2</strong> (<code>10,93 m²</code>) · <strong><code>1,0 HP</code></strong></td>
+<td style="text-align:left"><strong>Tường Nam PN 2</strong> (<code>x = 3,00 m</code>, <code>y = 10,80 m</code> / PA 2 <code>11,60 m</code>), <strong>thổi Bắc</strong></td>
+<td style="text-align:left"><strong>Tường Bắc PN 2</strong> (<code>x = 4,05 m</code>, <code>y = 13,50 m</code>), <strong>thổi Nam</strong></td>
+<td style="text-align:left"><strong>1)</strong> Nằm gọn trên <strong>khoảng nền trống cuối/cạnh giường</strong>, <strong>không treo trên bàn học máy tính và không thổi vào đầu giường</strong>.<br><strong>2)</strong> Bắc thang xịt rửa cực kỳ thoải mái, không lo nước bắn vào laptop/sách vở hay nệm Liên Á.</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>AC-3</strong></td>
+<td style="text-align:left"><strong>Phòng ngủ 3</strong> (<code>10,93 m²</code>) · <strong><code>1,0 HP</code></strong></td>
+<td style="text-align:left"><strong>Tường Bắc PN 3</strong> (<code>x = 3,00 m</code>, <code>y = 19,50 m</code> / PA 2 <code>20,30 m</code>), <strong>thổi Nam</strong></td>
+<td style="text-align:left"><strong>Tường Nam PN 3</strong> (<code>x = 4,05 m</code>, <code>y = 16,30 m</code>), <strong>thổi Bắc</strong></td>
+<td style="text-align:left">Đối xứng hoàn hảo với PN 2: <strong>luồng lạnh chạy dọc lối đi giữa tủ áo &amp; cuối giường</strong>, không phả đầu giường, dưới máy là nền trống 100% vệ sinh nhanh gọn.</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>AC-4</strong></td>
+<td style="text-align:left"><strong>Master (<code>16,0 m²</code>) + Trang điểm (<code>2,7 m²</code>)</strong> · <strong><code>1,5 HP</code></strong></td>
+<td style="text-align:left"><strong>Tường Bắc Master</strong> (<code>x = 2,95 m</code>, <code>y = 23,55 m</code> / PA 2 <code>24,35 m</code>), <strong>thổi Nam</strong></td>
+<td style="text-align:left"><strong>Tường Bắc Master</strong> (<code>x = 2,95 m</code>, <code>y = 23,05 m</code>), <strong>thổi Nam</strong></td>
+<td style="text-align:left">Giữ trục thổi dọc lối đi lệch giường, không thổi vào đỉnh đầu giường (cả PA 1/3/4 lẫn PA 2), đồng thời tràn khí mát nhẹ sang Góc trang điểm. Dưới máy chỉ có kệ console gỗ thấp <code>0,82 m</code> (không có TV/thiết bị điện), chừa trước mặt khoảng trống lớn đặt thang xịt rửa rất nhàn.</td>
+</tr>
+</tbody></table></div>
+<blockquote><p><strong>Khoảng cách vệ sinh thực tế:</strong> Luôn chừa khoảng hở phía trên đỉnh dàn lạnh tối thiểu <strong><code>15 cm</code></strong> dưới trần nhựa nano (<code>2,95–3,00 m</code>) để tháo nắp lưới lọc bụi dễ dàng và tối ưu lượng gió hồi làm lạnh sâu, tiết kiệm điện Inverter.</p></blockquote>
+<h3 id="b-nguyên-tắc-giấu-100-cục-nóng-bên-ngoài-nhà-thống-nhất-cho-cả-4-phương-án">B. Nguyên tắc Giấu 100% Cục nóng Bên ngoài Nhà <em>(Thống nhất cho cả 4 Phương án)</em></h3>
+<ol>
+<li><strong>Nguyên tắc tuyệt đối:</strong> <strong>KHÔNG đặt bất kỳ cục nóng nào bên trong không gian nhà, không treo trên hành lang/giếng trời Sân trong, và không để lộ trên mặt tiền hoặc bên sân phải.</strong> Toàn bộ 4 cục nóng được đưa <strong>ra hẳn bên ngoài tường bao</strong> và giấu kín tinh tế sau <strong>2 cụm hộp lam gỗ nhựa/nhôm thoáng khí <code>≥ 60%</code></strong>, có <strong>bệ chống rung &amp; máng thu nước ngưng/nước mưa</strong>:<ul>
+<li><strong>Cụm Trước (<code>CD-1</code> PK/Bếp + <code>CD-2</code> PN 2) — Góc cao kín khoang xe máy Tây (<code>x = 0,12..0,90 m, y = 4,04..4,40 m, cao +1,56..+2,70 m</code>):</strong><ul>
+<li>Xếp tầng 2 cục (<code>CD-1</code> dưới, <code>CD-2</code> trên) áp sát tường đặc ngoài góc Tây-Nam (<strong>lệch hoàn toàn về bên Trái cửa sổ Phòng khách <code>[0,95..3,55]</code></strong>, ngay phía trên cột <strong>Lọc nước tổng <code>0,02..1,40 m</code></strong>), lùi sâu <code>4,0 m</code> trong góc kín khoang xe máy có mái che.</li>
+<li>Đứng bên trong nhà hoàn toàn không thấy; đứng từ hiên phải (bên Đông) hay ngoài đường nhìn vào cũng bị tường/lam che kín hoàn toàn.</li>
+<li>Ống đồng từ <code>AC-1</code> &amp; <code>AC-2</code> đi âm gọn trong khoang trần nhựa nano dài <strong><code>~6,5–9,5 m</code></strong> (đúng ngưỡng tối ưu <code>3–10 m</code> của máy LG Inverter, <strong>không phải khoan 1 lỗ nào xuyên sàn mái BTCT chống dột</strong>!).</li>
+</ul></li>
+<li><strong>Cụm Sau (<code>CD-3</code> PN 3 + <code>CD-4</code> Master) — Ngoài tường Bắc <code>Giặt phơi</code>, mảng đặc Đông-Bắc (<code>x = 3,35..5,05 m, y = by1..by1+0,36 m, cao +1,72..+2,34 m</code>):</strong><ul>
+<li>Xếp ngang 2 cục áp sát mặt ngoài tường hậu đặc phía Bắc <code>Giặt phơi</code> (<strong>né hẳn cửa sổ Bắc <code>Giặt phơi</code> <code>[1,45..3,15]</code> <code>20 cm</code> về phía Đông</strong> và cách cửa hậu <code>2,15 m</code>).</li>
+<li>Bọc kín trong 1 hộp lam gỗ nhựa/nhôm có <strong>cửa mở bản lề</strong> đồng bộ màu tường hậu: thợ vệ sinh bảo trì định kỳ chỉ cần kê thang thấp ở Sân sau, <strong>tuyệt đối không phải trèo lên mái cao</strong>.</li>
+<li>Ống đồng từ <code>AC-3</code> &amp; <code>AC-4</code> đi âm trong khoang trần dài <strong><code>~4,0–10,2 m</code></strong> (<strong>khắc phục hoàn toàn đoạn ống quá ngắn <code>&lt; 3 m</code></strong>, đạt ngưỡng tối ưu <code>3–10 m</code> giúp máy lạnh LG Inverter chạy êm và bền máy nén!).</li>
+</ul></li>
+</ul></li>
+</ol>
+<h3 id="c-nguyên-tắc-thoát-nước-ngưng-máy-lạnh-tinh-tế-100-âm-không-nhỏ-giọt-không-hôi">C. Nguyên tắc Thoát nước Ngưng Máy lạnh Tinh tế (100% Âm · Không nhỏ giọt · Không hôi)</h3>
+<ul>
+<li><strong>Bắt buộc đi ống uPVC Ø27–34 bọc bảo ôn (chống đọng sương làm ố trần/tường)</strong> với <strong>độ dốc liên tục <code>≥ 2%</code></strong>, đấu nối vào hệ thoát nước có <strong>bẫy nước chữ U (P-trap) hoặc phễu ngăn mùi trước khi hòa vào trục thoát thải</strong> để khí cống không bao giờ trào ngược lên dàn lạnh phòng ngủ!</li>
+<li><strong>Lộ trình gọn đẹp nhất cho 4 dàn lạnh:</strong><ul>
+<li><strong><code>AC-1</code> (Tường Bắc Bếp):</strong> Đi âm ngang <code>0,62 m</code> sang Tây vào góc hộp kỹ thuật hành lang (<code>x = 1,38</code>) rồi thả đứng xuống trục thoát nước biên Tây.</li>
+<li><strong><code>AC-2</code> (PN 2):</strong> Trên PA 1/2/3 đi âm ngược sang hộp kỹ thuật thoát nước cạnh dock Roborock (<code>y = 10,62 m</code>, <code>~1,35 m</code>, có bẫy U chống mùi); trên PA 4 xuyên thẳng <code>15 cm</code> qua vách Bắc vào <code>WC chung</code>.</li>
+<li><strong><code>AC-3</code> (PN 3):</strong> Trên PA 1/2/3 đi âm ngang <code>1,6 m</code> sang Tây vào hộp kỹ thuật biên Tây (<code>x = 1,38</code>); trên PA 4 xuyên thẳng <code>15 cm</code> qua vách Nam vào <code>Tắm chung</code>.</li>
+<li><strong><code>AC-4</code> (Master):</strong> Trên cả 4 phương án đều xuyên thẳng <strong><code>15 cm</code></strong> qua tường Bắc vào trục thoát <code>WC Master</code> — <strong>không có đoạn ống ngưng nào đi ngang qua phòng ngủ!</strong></li>
+</ul></li>
+</ul>
+<h3 id="d-2-vị-trí-ty-quạt-trần-mr-vũ-đã-bỏ-ở-3-phòng-ngủ">D. 2 Vị trí Ty Quạt trần Mr. Vũ <em>(Đã bỏ ở 3 phòng ngủ)</em></h3>
+<div class="table-wrap"><table><thead><tr>
+<th style="text-align:center">Số</th>
+<th style="text-align:left">Không gian</th>
+<th style="text-align:left">Tâm lắp chuẩn</th>
+<th style="text-align:center">Khoảng cách tới dàn lạnh AC</th>
+<th style="text-align:left">Ghi chú</th>
+</tr></thead><tbody>
+<tr>
+<td style="text-align:center"><strong>1</strong></td>
+<td style="text-align:left"><strong>Phòng khách</strong></td>
+<td style="text-align:left">Tâm khu Sofa – TV (<code>x = 2,85, y = 6,25 m</code>)</td>
+<td style="text-align:center">Cách <code>AC-1</code> <code>~4,4 m</code></td>
+<td style="text-align:left">Mép cánh cách vách Bàn thờ <code>≥ 0,55 m</code> không bạt nhang</td>
+</tr>
+<tr>
+<td style="text-align:center"><strong>2</strong></td>
+<td style="text-align:left"><strong>Bếp + Bàn ăn</strong></td>
+<td style="text-align:left">Tâm bàn ăn phía Tây (<code>x = 2,35, y = 9,00 m</code>; PA 2: <code>1,50, 8,95 m</code>)</td>
+<td style="text-align:center">Cách <code>AC-1</code> <code>~1,70 m</code></td>
+<td style="text-align:left">Mép cánh cách miệng gió <code>AC-1</code> <code>≥ 1,10 m</code>, thoáng mát khi dùng bữa</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h2 id="5-quy-hoạch-hệ-tủ-bếp-trên-kịch-trần-thiết-bị-gia-dụng-chủ-chốt-revision-i">5. Quy hoạch Hệ Tủ bếp Trên kịch trần &amp; Thiết bị Gia dụng chủ chốt <em>(Revision I)</em></h2>
+<h3 id="a-hệ-tủ-bếp-trên-kịch-trần-tối-đa-sức-chứa-100-né-kính">A. Hệ Tủ bếp trên Kịch trần (Tối đa sức chứa · 100% Né Kính)</h3>
+<ul>
+<li>Để tăng tối đa chỗ cất giữ đồ khô, xoong nồi ít dùng và gia vị nhưng vẫn giữ <strong>cửa sổ Bếp lấy sáng chuẩn <code>&gt; 12,5%</code></strong>, cửa sổ Đông Bếp được dịch gọn về phía Bắc (<code>[8,60..10,00]</code> trên PA 1/3/4; <code>[8,75..10,60]</code> trên PA 2) để tạo khoảng tường đặc hoàn chỉnh phía Nam:<ol>
+<li><strong>Dãy tủ trên tường Đông (<code>x = 5,14..5,50 m</code>):</strong> Từ mép Nam tường bếp kéo dài trên <strong>bếp từ (<code>[7,90..8,60 m]</code>)</strong>, lắp <strong>máy hút mùi âm tủ phẳng đáy</strong>, nối tiếp <strong>tủ cầu cao bắc ngang trên đỉnh cửa sổ</strong> (<code>+2,36..+3,00 m</code>) ăn khớp liền mạch sang hộp tủ trên <strong>tủ lạnh Samsung</strong> (<code>+1,95..+3,00 m</code>).</li>
+<li><strong>Cánh tủ trên chữ L phía Nam (<code>x = 4,18..5,14 m, y = 7,90..8,26 m</code>):</strong> Tận dụng mặt Bắc bức tường vách Khách–Bếp (nằm hoàn toàn về phía Đông của <strong>Bàn thờ</strong>, không phạm vào không gian thờ).</li>
+<li><strong>Cánh tủ trên phía Bắc Bếp (<code>x = 3,75..4,82 m, y = 10,34..10,70 m</code>; PA 2 <code>11,14..11,50 m</code>):</strong> Liền kề bên trái tủ lạnh Samsung — cất trữ đồ khô, mì gói, sữa, máy ép chậm; phía dưới từ mặt đất lên <code>1,50 m</code> để thông thoáng cho <strong>dock Roborock</strong> &amp; <strong>quầy gia dụng khô</strong>.</li>
+</ol></li>
+<li><strong>Vật liệu &amp; Ánh sáng:</strong> Cánh Melamine/Laminate mờ hoặc gỗ sơn 2K (<strong>tuyệt đối không làm cánh kính</strong>), tích hợp <strong>dải đèn LED thanh nhôm hắt sáng dưới đáy tủ trên</strong> rọi trực tiếp lên mặt đá bếp để tối nấu nướng không bị bóng lưng.</li>
+</ul>
+<h3 id="b-thiết-bị-gia-dụng-hạ-tầng-điện-nước-chờ-sẵn">B. Thiết bị Gia dụng &amp; Hạ tầng Điện Nước Chờ sẵn</h3>
+<div class="table-wrap"><table><thead><tr>
+<th style="text-align:left">Thiết bị ưu tiên</th>
+<th style="text-align:left">Vị trí chốt (Revision I)</th>
+<th style="text-align:left">Yêu cầu Điện</th>
+<th style="text-align:left">Yêu cầu Nước &amp; Thoát nước</th>
+<th style="text-align:left">Lưu ý chống bất tiện thực tế</th>
+</tr></thead><tbody>
+<tr>
+<td style="text-align:left"><strong>Lọc nước tổng toàn nhà</strong></td>
+<td style="text-align:left">Góc <strong>khoang xe máy Tây Sân trước</strong> (<code>x = 0,55, y = 4,10</code>), có mái che</td>
+<td style="text-align:left">1 ổ cắm đôi <strong><code>IP55</code></strong> (<code>Lộ 7</code>, <code>+1,15 m</code>)</td>
+<td style="text-align:left">Đường đồng hồ vào + <strong>van bypass 3 ngả</strong> + ống xả sục rửa</td>
+<td style="text-align:left">Cột lọc cao <code>~1,45 m</code>, gọn góc sát tường nhà</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Robot Roborock tự giặt giẻ</strong></td>
+<td style="text-align:left"><strong>PA 1/2/3:</strong> Hốc chân tủ dưới <strong>cánh tủ trên Bắc Bếp</strong> (<code>x = 4,35, y = 10,70</code>; PA 2 <code>11,50</code>)<br><strong>PA 4:</strong> Hốc tủ sảnh đệm hành lang (<code>x = 2,10, y = 13,60</code>)</td>
+<td style="text-align:left">1 ổ cắm <strong><code>16A</code></strong> (<code>Lộ 5b</code>, <strong><code>+0,35 m</code></strong>)</td>
+<td style="text-align:left">1 van T-valve ren 21 + 1 ống thoát phi <code>34/42</code> có <strong>bẫy U chống mùi</strong></td>
+<td style="text-align:left">Hành lang Tây <code>1,10 m</code> thông thoáng 100%; sàn gạch liền cốt 0 gờ</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Máy rửa chén Toshiba &amp; Máy lọc RO</strong></td>
+<td style="text-align:left"><strong>Dưới mặt đá tường Đông</strong> cạnh &amp; dưới chậu rửa (<code>y = 9,30..10,00</code>; PA 2 <code>9,65..10,6</code>)</td>
+<td style="text-align:left">2 ổ riêng (<code>Toshiba 16A Lộ 5b</code> + <code>RO Lộ 5b</code>) âm trong khoang tủ chậu rửa ở <strong><code>+0,45 m</code></strong></td>
+<td style="text-align:left">2 van chia cấp lạnh + nhánh thoát chung co <strong>syphon chậu rửa</strong></td>
+<td style="text-align:left">Khoang Toshiba lọt lòng <code>60,5 × 60 × 82–85 cm</code>, bỏ hậu tủ</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Tủ lạnh Samsung mặt mờ</strong></td>
+<td style="text-align:left">Tường Đông Bắc Bếp (<code>x = 4,85..5,50, y = 10,05..10,65</code>)</td>
+<td style="text-align:left">1 ổ <strong><code>16A</code></strong> thuộc <strong>Lộ 4 Chạy liên tục</strong> (<code>+0,45</code> hoặc <code>+1,35 m</code>)</td>
+<td style="text-align:left">Chờ ống nước lọc Ø6 nếu lấy nước/đá tự động</td>
+<td style="text-align:left">Chừa khe hở tản nhiệt hai bên <code>3–5 cm</code></td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Bếp từ &amp; Hút mùi âm</strong></td>
+<td style="text-align:left">Tường Đông Nam Bếp (<code>x = 5,20, y = 8,30</code>)</td>
+<td style="text-align:left">Hộp đấu dây/CB <strong><code>32A</code></strong> âm tủ (<code>+0,55 m</code>); Hút mùi <code>+2,05 m</code> giấu trong tủ trên</td>
+<td style="text-align:left">Ống thoát mùi Ø150 đi ngắn xuyên tường Đông hoặc lên trần</td>
+<td style="text-align:left">Gắn chụp che mưa + lưới côn trùng đầu ra</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Sạc cầm tay Tineco</strong></td>
+<td style="text-align:left">Cuối hành lang Tây cách cửa vào <code>Giặt phơi</code> <code>~1,05 m</code> (<code>x = 0,25, y = 24,00 m</code>; PA 2 <code>24,80 m</code>; PA 4 <code>23,50 m</code>)</td>
+<td style="text-align:left">1 ổ đôi (<code>+0,35 m</code>)</td>
+<td style="text-align:left">—</td>
+<td style="text-align:left">Lùi đủ <code>1,05 m</code> để cánh cửa mở vào trong (<code>opens: S</code>) không đập vào máy</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Máy giặt Electrolux (+ chờ sấy) &amp; Chậu giặt tay</strong></td>
+<td style="text-align:left">Trong <strong>Phòng <code>Giặt phơi</code> có mái che</strong> (<code>x = 1,45..3,05</code>, tựa vách Nam chung trục <code>WC Master</code>)</td>
+<td style="text-align:left"><strong>1 ổ đôi <code>IP55</code> <code>16A</code></strong> bên trái máy tại trụ <code>x = 1,33</code> (<code>+1,15 m</code>) + 1 ổ tủ gấp đồ (<code>x = 3,55, +1,10 m</code>)</td>
+<td style="text-align:left">Nhánh cấp lạnh <code>Ø25</code> từ trục Tây + 2 nhánh thoát <code>Ø60</code> có <strong>phễu ngăn mùi + bẫy U</strong></td>
+<td style="text-align:left">Đi mưa không ướt; chậu giặt tay <strong>né kính</strong> (không gương); cách ly <code>WC Master</code> bằng vách kín + hút mùi âm trần</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h2 id="6-bảng-chi-tiết-ổ-cắm-công-tắc-lan-thiết-bị-theo-từng-phòng-chuẩn-pa-1-revision-i">6. Bảng Chi tiết Ổ cắm, Công tắc, LAN &amp; Thiết bị theo từng Phòng <em>(Chuẩn PA 1 — Revision I)</em></h2>
+<blockquote><p>Nguyên tắc đi dây: <strong>Tất cả thiết bị bàn làm việc, bàn học và kệ TV đều đưa ổ cắm xuống dưới gầm bàn (<code>+0,30 m</code>) hoặc sau kệ (<code>+0,35 m</code>)</strong> kết hợp ống gen âm tường/nắp luồn dây mặt bàn để <strong>trên mặt bàn không bao giờ bị rối dây điện</strong>.</p></blockquote>
+<h3 id="1-sân-trước-hiên-đón-y-000-440-m">1. Sân trước &amp; Hiên đón (<code>y = 0,00 .. 4,40 m</code>)</h3>
+<ul>
+<li><strong>Khoang sân kỹ thuật bên Trái:</strong> <code>1 × Đôi IP55</code> (<code>+1,15 m</code>) tại góc Lọc nước tổng (<code>y = 4,10 m</code>); <code>1 × Đôi IP55</code> (<code>+1,15 m</code>) phục vụ rửa xe/sân.</li>
+<li><strong>Hiên đón bên Phải:</strong> <code>1 × Đôi IP44</code> (<code>+0,45 m</code>) tại trụ hiên ngoài; chuông cửa cạnh cửa chính (<code>+1,35 m</code>).</li>
+</ul>
+<h3 id="2-phòng-khách-bàn-thờ-1680-m²-025550-460780-m">2. Phòng khách + Bàn thờ (<code>16,80 m²</code> · <code>0,25..5,50 × 4,60..7,80 m</code>)</h3>
+<ul>
+<li><strong>Cạnh cửa chính bên trong (<code>x = 5,50, y = 4,85 m</code>, <code>+1,20 m</code>):</strong> Mặt 5–6 hạt (đèn PK, hắt trần nano, đèn sân xe, <strong>Quạt trần Mr. Vũ #1</strong>, công tắc 2 chiều đầu hành lang).</li>
+<li><strong>Cạnh Bàn thờ (<code>x = 4,35, y = 7,80 m</code>, <code>+1,15 m</code>):</strong> Công tắc đèn Bàn thờ + <code>1 × Ổ cắm đơn</code> ở <code>+0,35 m</code> (nếu dùng đèn thờ cắm điện, giấu dây sau lam).</li>
+<li><strong>Khu Sofa (<code>x = 0,25 m</code>):</strong> Góc Nam-Tây (<code>y = 4,90 m</code>, <code>+0,45 m</code>) &amp; góc Bắc-Tây (<code>y = 7,65 m</code>, <code>+0,45 m</code>) mỗi nơi <code>1 × Đôi 3 chấu + USB</code> (sạc điện thoại, quạt KDK, đèn sàn).</li>
+</ul>
+<h3 id="3-bếp-bàn-ăn-1470-m²-025550-7901070-m">3. Bếp + Bàn ăn (<code>14,70 m²</code> · <code>0,25..5,50 × 7,90..10,70 m</code>)</h3>
+<ul>
+<li><strong>Tường Tây (<code>x = 0,25 m</code>):</strong> ổ cắm bàn ăn <code>1 × Đôi 3 chấu</code> tại <code>y = 9,30 m</code> (<code>+0,45 m</code>); cụm công tắc đèn bếp, đèn LED gầm tủ bếp trên &amp; <strong>Quạt trần Mr. Vũ #2</strong> ở <code>y = 8,15 m</code> (<code>+1,20 m</code>).</li>
+<li><strong>Tường Đông &amp; Mặt đá (<code>x = 5,50 m</code>, khớp cửa sổ mới <code>[8,60..10,00]</code>):</strong><ul>
+<li>Khoang bếp từ (<code>y = 8,30 m</code>): Hộp đấu dây <strong><code>32A</code></strong> âm dưới tủ (<code>+0,55 m</code>) + ổ Hút mùi giấu trong tủ bếp trên (<code>+2,05 m</code>).</li>
+<li>Mặt bếp Nam (<code>y = 8,08 m</code>, <code>+1,15 m</code>): <code>1 × Đôi 3 chấu có công tắc từng ổ</code> (cho ấm siêu tốc, máy xay, ngay dưới cánh tủ trên).</li>
+<li>Dưới chậu rửa (<code>y = 9,30 m</code>, <code>+0,45 m</code>): <strong><code>1 × Ổ đơn/đôi</code> cho máy lọc nước RO uống trực tiếp</strong>.</li>
+<li>Khoang Máy rửa chén Toshiba (<code>y = 9,98 m</code>, <code>+0,45 m</code> trong tủ chậu rửa): <code>1 × Ổ 16A</code> (<code>Lộ 5b</code>).</li>
+<li>Sau Tủ lạnh Samsung (<code>y = 10,35 m</code>, <code>+0,45</code> hoặc <code>+1,35 m</code>): <code>1 × Ổ 16A</code> (<strong>Lộ 4 Chạy liên tục</strong>).</li>
+</ul></li>
+<li><strong>Tường Bắc Bếp dưới cánh tủ trên mới (<code>x = 4,35, y = 10,70 m</code>):</strong><ul>
+<li><strong>Trên mặt quầy khô (<code>+1,15 m</code>):</strong> <strong><code>1 × Cụm 3 ổ cắm có công tắc</code></strong> cho nồi cơm điện, nồi chiên không dầu, máy pha cà phê (vị trí khô ráo tuyệt đối, xa chậu rửa!).</li>
+<li><strong>Sát nền (<code>+0,35 m</code>):</strong> <code>1 × Ổ 16A</code> + cấp/thoát nước cho <strong>Dock Roborock</strong>.</li>
+<li><strong>Trên cao (<code>x = 2,00, y = 10,70 m</code>, <code>+2,60 m</code>):</strong> Nguồn chờ <strong><code>AC-1</code> (<code>2,0 HP</code>)</strong> thổi thẳng Nam dọc trục Bàn ăn – Phòng khách.</li>
+</ul></li>
+<li><em>(Riêng PA 2 có Đảo bếp <code>1,80 m</code>: chôn sẵn ống gen âm sàn trước khi đổ bê tông lên ổ cắm hông Tây Đảo bếp ở <code>x = 3,25, y = 9,30 m</code>).</em></li>
+</ul>
+<h3 id="4-hành-lang-tây-x-025135-m">4. Hành lang Tây (<code>x = 0,25..1,35 m</code>)</h3>
+<ul>
+<li>Công tắc 2 chiều đèn hành lang tại hai đầu (<code>y = 10,95 m</code> &amp; <code>y = 24,00 m</code>, <code>+1,20 m</code>) + đèn LED cảm biến chân tường ban đêm.</li>
+<li><strong>Cuối hành lang (<code>x = 0,25, y = 24,00 m</code>, <code>+0,35 m</code>; PA 2 <code>24,80 m</code>; PA 4 <code>23,50 m</code>):</strong> <code>1 × Đôi 3 chấu</code> sạc <strong>Tineco</strong> (cách cửa phòng <code>Giặt phơi</code> <code>~1,05 m</code>).</li>
+</ul>
+<h3 id="5-phòng-ngủ-2-phòng-ngủ-3-1093-m²phòng-không-lắp-quạt-trần">5. Phòng ngủ 2 &amp; Phòng ngủ 3 (<code>10,93 m²</code>/phòng — Không lắp quạt trần)</h3>
+<ul>
+<li><strong>Công tắc cửa (<code>+1,20 m</code> tại tường trong <code>x = 2,45 m</code>, ngoài cánh cửa mở):</strong> Đèn chính + đèn hắt trần + 1 công tắc 2 chiều về đầu giường.</li>
+<li><strong>Hai bên đầu giường (<code>+0,65 m</code>):</strong> Bên tap (<code>1 × Đôi + USB-C + công tắc 2 chiều</code>); bên đối diện giường (<code>1 × Đôi 3 chấu</code> cho sạc + quạt đứng KDK nếu cần).</li>
+<li><strong>Dưới gầm bàn học (<code>+0,30 m</code>, tường Bắc PN 2 / tường Nam PN 3 ở <code>x = 2,55..2,80 m</code>):</strong> <strong><code>1 × Cụm 3 ổ cắm + 1 × LAN Cat6</code></strong> giấu dây PC/đèn bàn dưới gầm + <strong><code>1 × Ổ đôi</code> trên mặt bàn (<code>+0,85 m</code>)</strong> cắm sạc nhanh <em>(PA 4 bàn tường Đông dưới cửa sổ bậu <code>0,80 m</code> đặt gọn tất cả xuống <code>+0,35 m</code> dưới mặt bàn)</em>.</li>
+<li><strong>Trên cao (<code>+2,60 m</code>):</strong> Nguồn chờ <strong><code>AC-2</code></strong> (tường Nam PN 2 <code>x = 3,00</code> trên PA 1/2/3; tường Bắc PN 2 <code>x = 4,05</code> trên PA 4) và <strong><code>AC-3</code></strong> (tường Bắc PN 3 <code>x = 3,00</code> trên PA 1/2/3; tường Nam PN 3 <code>x = 4,05</code> trên PA 4) — đều nằm trên nền trống 100%, không vướng giường/bàn!</li>
+</ul>
+<h3 id="6-wc-chung-240-m²-tắm-chung-360-m²">6. WC chung (<code>2,40 m²</code>) &amp; Tắm chung (<code>3,60 m²</code>)</h3>
+<ul>
+<li>Công tắc đèn + quạt hút mùi đặt <strong>ngoài cửa tại hành lang (<code>+1,20 m</code>)</strong>; ngoài <code>Tắm chung</code> thêm <strong>công tắc 2 cực <code>20A</code> có đèn báo cho Máy nước nóng</strong>.</li>
+<li>Trong <code>WC chung</code>: <code>1 × Ổ IP44</code> cạnh gương lavabo (<code>+1,15 m</code>) + <code>1 × Ổ IP44</code> thấp cạnh bồn cầu (<code>+0,35 m</code>) chờ <strong>nắp rửa điện tử</strong>.</li>
+<li>Trong <code>Tắm chung</code>: đầu chờ dây cứng nối <strong>Máy nước nóng (<code>+2,20 m</code>)</strong>.</li>
+</ul>
+<h3 id="7-phòng-ngủ-master-1600-m²-không-tv-không-quạt-trần">7. Phòng ngủ Master (<code>16,00 m²</code> — Không TV · Không quạt trần)</h3>
+<ul>
+<li><strong>Cạnh cửa phòng (<code>x = 1,45, y = 22,53 m</code>, <code>+1,20 m</code>):</strong> Cụm đèn chính + đèn hắt ngủ + công tắc 2 chiều về 2 bên tap đầu giường.</li>
+<li><strong>Hai bên đầu giường King (<code>+0,65 m</code>, tường Nam ở <code>x = 2,88 &amp; 5,22 m</code>; PA 2 tường Đông):</strong> Mỗi bên <strong><code>1 × Đôi 3 chấu + USB-C</code> + hạt đảo chiều đèn phòng</strong> (nằm ngoài thân giường, ngay trên tap <code>0,52 m</code>, đủ dùng cho sạc điện thoại + quạt đứng KDK khi cần).</li>
+<li><strong>Cụm Ổ cắm &amp; Mạng DƯỚI GẦM BÀN LÀM VIỆC <code>1,60 m</code> (<code>+0,30 m</code>, trung tâm hệ làm việc):</strong><ul>
+<li><em>Bố trí chuẩn theo thiết kế góc Laptop Desk Setup <code>1,60 m</code>:</em> Tủ 5 ngăn kéo đầu bàn (<code>0..0,42 m</code>) kết hợp hộc minibar đối diện, <strong>toàn bộ khoang trống để chân ở giữa (<code>0,44..1,16 m</code>)</strong>, tựa tường đặc 100% (cửa sổ Đông trên PA 1/3/4 đã dịch cạnh giường tránh chói màn hình, kết hợp vách lam gỗ dọc trang trí bên hông).</li>
+<li><strong>Đặt tại tâm khoang để chân (<code>y = 22,86 m</code> trên PA 1/3/4; <code>x = 1,45, y = 22,24 m</code> trên PA 2), cao <code>+0,30 m</code> (dưới mặt bàn gỗ <code>0,72 m</code>):</strong> <strong><code>1 × Bộ 6 ổ cắm 3 chấu + 2 × Cổng LAN Cat6</code></strong> kết hợp <strong>nắp luồn dây nhôm chữ nhật &amp; máng sắt thu dây treo dưới gầm (<code>+0,60 m</code>)</strong> → Cắm gọn màn hình kép, dock laptop, loa, đèn bàn ấm; bổ sung <strong>1 × Ổ đôi mặt bàn (<code>+0,88 m</code>)</strong> trên mảng tường đặc cho sạc nhanh, <strong>tuyệt đối không có sợi dây thừa lòng thòng dưới chân</strong>!</li>
+</ul></li>
+<li><strong>Trên kệ Console thấp tường Bắc (<code>x = 2,95, y = 23,55 m</code>):</strong> <code>1 × Đôi 3 chấu</code> ở <code>+0,95 m</code> (máy lọc không khí / đèn ngủ — <strong>KHÔNG</strong> kéo ổ TV); phía trên ở <code>+2,60 m</code> là <strong><code>AC-4</code> (<code>1,5 HP</code>)</strong> thoát ngưng 15 cm thẳng vào <code>WC Master</code>.</li>
+</ul>
+<h3 id="8-góc-trang-điểm-273-m²-wc-master-280-m²">8. Góc Trang điểm (<code>2,73 m²</code>) &amp; WC Master (<code>2,80 m²</code>)</h3>
+<ul>
+<li><strong>Trang điểm:</strong> Công tắc đèn phòng &amp; công tắc <code>WC Master</code> + <strong>quạt hút mùi âm trần</strong> trên mảng tường bên phải vòm mở (<code>x = 4,75, y = 23,65 m</code>, <code>+1,20 m</code>); cạnh bàn trang điểm <code>1,10 m</code> (<code>x = 4,10, y = 25,05 m</code>, <code>+0,90 m</code>) đặt <strong><code>1 × Đôi 3 chấu</code> + công tắc đèn gương LED</strong> (dùng máy sấy tóc, máy uốn tiện tay).</li>
+<li><strong>WC Master (thông gió âm trần Ø100 cách ly mùi với <code>Giặt phơi</code>):</strong> <code>1 × Ổ IP44</code> cạnh gương lavabo (<code>x = 3,28, y = 25,05 m</code>, <code>+1,15 m</code>) + <code>1 × Ổ IP44</code> thấp cạnh bồn cầu (<code>x = 1,52, y = 25,05 m</code>, <code>+0,35 m</code>) chờ <strong>nắp rửa điện tử</strong>; trên trần lắp <strong>quạt hút âm trần siêu êm <code>Ø100</code></strong> (đấu chung hoặc công tắc trễ với đèn WC) dẫn ống cứng PVC <code>Ø100</code> đi thẳng <code>1,85 m</code> trong khoang trần qua mặt ngoài tường Bắc (<code>+2,85 m</code>, có van 1 chiều + chụp che mưa).</li>
+</ul>
+<h3 id="9-phòng-giặt-phơi-có-mái-che-866-m²-sân-sau-phơi-nắng-y-2515-3100-m">9. Phòng <code>Giặt phơi</code> có mái che (<code>8,66 m²</code>) &amp; <code>Sân sau</code> phơi nắng (<code>y = 25,15 .. 31,00 m</code>)</h3>
+<ul>
+<li><strong>Trụ tường cạnh cửa hành lang (<code>x = 1,33, y = 25,15 m</code> / PA 2 <code>25,95</code> / PA 4 <code>24,65</code>, <code>+1,15 m</code>):</strong> <strong><code>1 × Ổ đôi IP55 16A</code> (<code>Lộ 7</code>)</strong> cấp nguồn cho <strong>máy giặt Electrolux &amp; chờ máy sấy xếp chồng</strong> (dễ rút phích vệ sinh, không bị kẹt sau lưng máy).</li>
+<li><strong>Tủ đựng đồ &amp; gấp quần áo (<code>x = 3,55</code>, <code>+1,10 m</code>):</strong> <code>1 × Đôi 3 chấu</code> dùng cho bàn ủi hơi nước, sạc máy hút bụi phụ hoặc đèn làm việc khu gấp đồ.</li>
+<li><strong>Tường Tây cạnh cửa vào (<code>x = 0,25, y = 25,45 m</code>, <code>+1,20 m</code>):</strong> Mặt 2–3 hạt công tắc đèn phòng <code>Giặt phơi</code> &amp; đèn/bơm <code>Sân sau</code> (né cánh cửa hậu mở vào trong).</li>
+<li><strong>Trục cấp thoát &amp; Vòi sân sau:</strong> Nhánh cấp lạnh <code>Ø25</code> từ trục Tây phục vụ <code>Electrolux (x = 1,80)</code>, <code>Chậu giặt tay (x = 2,65)</code> và chạy ra tường Bắc <code>by1_new</code> cấp <strong>vòi rửa sân sau</strong>; 1 <strong>phễu thu sàn riêng có bẫy ngăn mùi</strong> ở <code>Giặt phơi</code> nối ra trục thoát biên Tây.</li>
+</ul>
+<hr>
+<h2 id="7-tổng-hợp-khác-biệt-theo-4-phương-án-pa-1-pa-2-pa-3-pa-4">7. Tổng hợp Khác biệt theo 4 Phương án (PA 1 · PA 2 · PA 3 · PA 4)</h2>
+<div class="table-wrap"><table><thead><tr>
+<th style="text-align:left">Hạng mục thay đổi</th>
+<th style="text-align:left">PA 1 · Gỗ ấm <em>(Gốc)</em></th>
+<th style="text-align:left">PA 2 · Japandi <em>(Dài +0,80 m)</em></th>
+<th style="text-align:left">PA 3 · Tối giản Xám</th>
+<th style="text-align:left">PA 4 · Mái dốc <code>22°</code></th>
+</tr></thead><tbody>
+<tr>
+<td style="text-align:left"><strong>Cửa sổ Đông Bếp &amp; Tủ bếp trên</strong></td>
+<td style="text-align:left">Cửa sổ <code>[8,60..10,00]</code> (<code>1,40×1,35</code>), tủ trên chữ L + cầu trên cửa sổ + tủ Bắc</td>
+<td style="text-align:left">Cửa sổ <code>[8,75..10,60]</code> (<code>1,85×1,35</code>), thêm <strong>ổ cắm Đảo bếp</strong></td>
+<td style="text-align:left">Giống PA 1 + vách che bếp <code>2,65 m</code></td>
+<td style="text-align:left">Giống PA 1</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Vị trí <code>AC-2</code> &amp; <code>AC-3</code></strong></td>
+<td style="text-align:left"><code>AC-2</code> tường <strong>Nam PN 2</strong>, <code>AC-3</code> tường <strong>Bắc PN 3</strong> (<code>x = 3,00</code>) trên nền trống</td>
+<td style="text-align:left">Giống PA 1 (dịch <code>y +0,80</code>)</td>
+<td style="text-align:left">Giống PA 1</td>
+<td style="text-align:left"><code>AC-2</code> tường <strong>Bắc PN 2</strong>, <code>AC-3</code> tường <strong>Nam PN 3</strong> (<code>x = 4,05</code>) + thoát ngưng <code>15 cm</code></td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Giấu 4 Cục nóng (<code>CD-1..4</code>)</strong></td>
+<td style="text-align:left"><strong>100% đưa ra ngoài nhà</strong> sau 2 hộp lam (góc xe máy Tây &amp; <strong>tường đặc Đông-Bắc ngoài <code>Giặt phơi</code> <code>3,35..5,05 m</code></strong>)</td>
+<td style="text-align:left">Giống PA 1 (0 lỗ khoan mái)</td>
+<td style="text-align:left">Giống PA 1 (0 lỗ khoan mái)</td>
+<td style="text-align:left"><strong>Giống PA 1</strong> (thống nhất 100% ngoài nhà, né ranh Đông)</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong><code>Giặt phơi</code> &amp; <code>Sân sau</code></strong></td>
+<td style="text-align:left"><strong><code>8,66 m²</code> có mái che</strong> (<code>y = 25,15..26,80</code>) + Sân phơi nắng <code>4,0 m</code></td>
+<td style="text-align:left"><strong><code>8,66 m²</code> có mái che</strong> (<code>y = 25,95..27,60</code>) + Sân <code>4,0 m</code></td>
+<td style="text-align:left">Giống PA 1</td>
+<td style="text-align:left"><strong><code>8,66 m²</code> chung mái dốc</strong> (<code>y = 24,65..26,30</code>) + Sân trà &amp; Giàn phơi đứng Tây <code>4,5 m</code></td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Bàn <code>1m6</code> Master (Desk Setup)</strong></td>
+<td style="text-align:left">Bàn tường Đông (<code>5,50</code> đặc), 6 ổ + 2 LAN gầm <code>+0,30 m</code> &amp; ổ <code>+0,88 m</code> tại <code>y = 22,86 m</code></td>
+<td style="text-align:left">Bàn tường <strong>Tây</strong> (<code>1,45</code> đặc), 6 ổ + 2 LAN gầm <code>+0,30 m</code> tại <code>y = 22,24 m</code> + ổ <code>+0,88 m</code></td>
+<td style="text-align:left">Giống PA 1</td>
+<td style="text-align:left">Bàn tường Đông (<code>5,50</code> đặc), 6 ổ + 2 LAN gầm <code>+0,30 m</code> &amp; ổ <code>+0,88 m</code> tại <code>y = 22,36 m</code></td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Dock Roborock</strong></td>
+<td style="text-align:left">Hốc dưới tủ trên Bắc Bếp (<code>x = 4,35, y = 10,70</code>)</td>
+<td style="text-align:left">Hốc dưới tủ trên Bắc Bếp (<code>x = 4,35, y = 11,50</code>)</td>
+<td style="text-align:left">Hốc dưới tủ trên Bắc Bếp (<code>x = 4,35, y = 10,70</code>)</td>
+<td style="text-align:left">Hốc dưới tủ sảnh đệm hành lang (<code>x = 2,10, y = 13,60</code>)</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h2 id="8-xem-trực-quan-tủ-bếp-trên-lớp-điện-máy-lạnh-trên-mô-hình-3d">8. Xem trực quan Tủ bếp trên &amp; Lớp <code>Điện &amp; Máy lạnh</code> trên Mô hình 3D</h2>
+<p>Bản vẽ 3D đã cập nhật đồng bộ <strong>Phòng <code>Giặt phơi</code> có mái che (<code>8,66 m²</code>)</strong>, <strong>giàn phơi nắng <code>Sân sau</code></strong>, <strong>hệ tủ bếp trên kịch trần</strong>, <strong>2 quạt trần Mr. Vũ</strong> (bỏ ở 3 phòng ngủ), <strong>4 vị trí dàn lạnh mới</strong>, <strong>hộp lam giấu cục nóng</strong> và <strong>ổ cắm dưới gầm bàn làm việc 1m6 Master</strong>:</p>
+<ul>
+<li>Xem trực tiếp lớp Điện &amp; Máy lạnh PA 1: <strong><a href="../index.html#opt-pa1-level-G-mep">Mô hình 3D M&amp;amp;E · PA 1</a></strong>.</li>
+</ul>
+  </article>
+  <footer class="doc-foot">
+    Bản tham khảo công năng &amp; góp ý kỹ thuật (không cấp quyền sao chép hay tải bản vẽ gốc) — Dữ liệu riêng tư lưu nội bộ.
+  </footer>
+</main>
+<button type="button" id="to-top" aria-label="Lên đầu trang" title="Lên đầu trang">↑ Đầu trang</button>
+<script>(function(){var b=document.getElementById("to-top");if(!b)return;window.addEventListener("scroll",function(){b.classList.toggle("show",window.scrollY>260);},{passive:true});b.addEventListener("click",function(){window.scrollTo({top:0,behavior:"smooth"});});})();</script>
+<script>(function(){["contextmenu","copy","cut","selectstart"].forEach(function(ev){document.addEventListener(ev,function(e){e.preventDefault();});});document.addEventListener("keydown",function(e){if((e.ctrlKey||e.metaKey)&&["c","x","s","p","u","a"].indexOf((e.key||"").toLowerCase())>=0)e.preventDefault();});})();</script>
+<script>
+(function(){
+  var bar = document.getElementById("chk-bar");
+  if (!bar) return;
+  var boxes = Array.prototype.slice.call(document.querySelectorAll("input[data-chk-id]"));
+  var stat = document.getElementById("chk-stat"), fill = document.getElementById("chk-fill");
+  function load() {
+    try { return JSON.parse(localStorage.getItem("mdh2027_chk") || "{}"); } catch (e) { return {}; }
+  }
+  function save(data) {
+    try { localStorage.setItem("mdh2027_chk", JSON.stringify(data)); } catch (e) {}
+  }
+  function refresh() {
+    var done = boxes.filter(function(b){ return b.checked; }).length;
+    if (stat) stat.textContent = done + " / " + boxes.length + " hạng mục";
+    if (fill) fill.style.width = (boxes.length ? Math.round(done * 100 / boxes.length) : 0) + "%";
+  }
+  var saved = load();
+  boxes.forEach(function(b) {
+    var id = b.getAttribute("data-chk-id");
+    if (Object.prototype.hasOwnProperty.call(saved, id)) b.checked = !!saved[id];
+    b.addEventListener("change", function() {
+      var cur = load();
+      cur[id] = b.checked;
+      save(cur);
+      refresh();
+    });
+  });
+  var reset = document.getElementById("chk-reset");
+  if (reset) reset.addEventListener("click", function() {
+    boxes.forEach(function(b){ b.checked = false; });
+    save({});
+    refresh();
+  });
+  refresh();
+})();
+</script>
+</body>
+</html>
