@@ -4,7 +4,7 @@ Trang tương tác giúp **team kỹ thuật & bạn bè** xem xoay 360° trực
 
 | Phương án đã chốt | Phong cách & Đặc trưng nổi bật | Link mở nhanh |
 | :--- | :--- | :--- |
-| **PA 1 · Gỗ ấm (Revision N)** | **Mái bằng 2 lớp bo góc ốp gỗ + đèn LED**, sân trước đá xám, bậc tam cấp LED & rào lam gỗ (`5,75 × 22,60 m` · **`121,75 m²`**), Bếp chữ L + Bệ sơ chế ngoài `Sân sau`, Master `16,0 m²`, Giặt phơi `8,7 m²` | [Xem Mặt tiền](https://thuanphatt.github.io/nha-2027-3d/#opt-pa1-facade) |
+| **PA 1 · Gỗ ấm (Revision O)** | **Mái bằng 2 lớp bo góc ốp gỗ + đèn LED**, sân trước đá xám, bậc tam cấp LED & rào lam gỗ (`5,75 × 22,60 m` · **`121,75 m²`**), **Bếp chữ L thoáng rộng `1,65–1,70 m` (tủ lạnh Đông-Nam quay Tây, bếp từ Bắc, bàn ăn ngang 6 ghế)** + Bệ sơ chế ngoài `Sân sau`, Master `16,0 m²`, Giặt phơi `8,7 m²` | [Xem Mặt tiền](https://thuanphatt.github.io/nha-2027-3d/#opt-pa1-facade) |
 
 - **Mở thẳng `Mặt tiền & Sân trước` (ban ngày / đèn tối):** [Ban ngày](https://thuanphatt.github.io/nha-2027-3d/#opt-pa1-facade) · [Đèn tối](https://thuanphatt.github.io/nha-2027-3d/#opt-pa1-facade-cozy)
 - **Mở thẳng Nội thất toàn nhà:** https://thuanphatt.github.io/nha-2027-3d/#opt-pa1-level-G
@@ -22,7 +22,7 @@ Bấm nút **`📄 Tài liệu & 2D`** trên thanh điều khiển hoặc mở t
 | **📐 Bản vẽ CAD 2D & Phối cảnh** | Mặt bằng trệt 1:125, mặt đứng, mặt cắt A-A & 3 phối cảnh 3D (gồm chính diện Mặt tiền) | [Mở trên Web](https://thuanphatt.github.io/nha-2027-3d/docs/ban-ve-2d.html) |
 | **⚡ Sơ đồ Điện, Nước & Máy lạnh** | Bảng tải CB/dây, LED mặt tiền & sân trước, 4 vị trí LG, giấu 100% cục nóng & thoát ngưng bẫy U | [Mở trên Web](https://thuanphatt.github.io/nha-2027-3d/docs/dien-nuoc-may-lanh.html) |
 | **🏠 Tóm tắt Công năng & Diện tích** | Bố cục không gian, thông gió tự nhiên & bảng diện tích **PA 1 · Gỗ ấm (`121,75 m²`)** | [Mở trên Web](https://thuanphatt.github.io/nha-2027-3d/docs/dac-ta-thiet-ke.html) |
-| **✅ Checklist Thi công & Nghiệm thu** | Tích đánh dấu từng hạng mục móng, chống thấm, M&E âm tường & chạy thử | [Mở trên Web](https://thuanphatt.github.io/nha-2027-3d/docs/checklist-thi-cong.html) |
+| **✅ Checklist Thi công & Nghiệm thu** | **16 bài học xương máu xây nhà (10 Nói KHÔNG · 6 Nên làm)** + tích đánh dấu móng, chống thấm, M&E âm tường & chạy thử | [Mở trên Web](https://thuanphatt.github.io/nha-2027-3d/docs/checklist-thi-cong.html) |
 | **🛠️ Vật liệu & Thiết bị ưu tiên** | Nguyên tắc né kính, trần nhựa nano, vật liệu tủ bếp, đá bếp & thiết bị phổ thông | [Mở trên Web](https://thuanphatt.github.io/nha-2027-3d/docs/vat-lieu-thiet-bi.html) |
 
 *Lưu ý: Phiên bản trực tuyến chỉ phục vụ tham khảo và góp ý kỹ thuật (đã ẩn file CAD gốc `.DXF`/`.PDF`, địa chỉ và chi tiết an ninh để bảo mật).*
