@@ -4,7 +4,7 @@ Trang tương tác giúp **team kỹ thuật & bạn bè** xem xoay 360° trực
 
 | Phương án đã chốt | Phong cách & Đặc trưng nổi bật | Link mở nhanh |
 | :--- | :--- | :--- |
-| **PA 1 · Gỗ ấm (Revision Q)** | **Nhà xe máy 4 chiếc kín thẩm mỹ bên Tây (bình phong lam gỗ + bồn cây che mặt đường)**, **Khu sơ chế cá sống/lươn/gà vịt ngoài `Sân sau` (`3,4 m²` có mái che, sàn rửa ướt hạ cốt `-3 cm`)**, mái 2 lớp bo góc tinh gọn (`5,75 × 22,60 m` · **`121,75 m²`**), Bếp chữ L `1,65–1,70 m`, Master `16,0 m²`, Giặt phơi `8,7 m²` | [Xem Mặt tiền](https://thuanphatt.github.io/nha-2027-3d/#opt-pa1-facade) |
+| **PA 1 · Gỗ ấm (Revision R)** | **`Sân sơ chế` cá sống/lươn/gà ngay sau Bếp (1 bước qua cửa lùa, cổng phụ vườn Nhà Ngoại) + `Kho bếp` (`2,9 m²`) & tủ lạnh âm hốc phẳng**, nhà xe 4 chiếc giấu lam gỗ (`5,75 × 23,60 m` · **`124,32 m²`**), mái 2 lớp tinh gọn, Master `15,2 m²`, Giặt phơi `7,6 m²` | [Xem Tầng trệt](https://thuanphatt.github.io/nha-2027-3d/#opt-pa1-level-G) |
 
 - **Mở thẳng `Mặt tiền & Sân trước` (ban ngày / đèn tối):** [Ban ngày](https://thuanphatt.github.io/nha-2027-3d/#opt-pa1-facade) · [Đèn tối](https://thuanphatt.github.io/nha-2027-3d/#opt-pa1-facade-cozy)
 - **Mở thẳng Nội thất toàn nhà:** https://thuanphatt.github.io/nha-2027-3d/#opt-pa1-level-G
