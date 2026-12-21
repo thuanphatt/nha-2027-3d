@@ -15,11 +15,12 @@ Trang tương tác giúp **team kỹ thuật & bạn bè** xem xoay 360° trực
 - **Mở Mặt sau & Sân sau sạch:** https://thuanphatt.github.io/nha-2027-3d/#opt-pa1-house-rear
 - **Mở lớp Điện & Máy lạnh 3D:** https://thuanphatt.github.io/nha-2027-3d/#opt-pa1-level-G-mep
 
-## Bộ 5 Tài liệu Xem ngay & Góp ý (Mở trong Ngăn trượt 1 Chạm)
-Bấm nút **`📄 Tài liệu & 2D`** trên thanh điều khiển hoặc mở trực tiếp từng trang:
+## Bộ 6 Tài liệu Xem ngay & Góp ý (Mở trong Ngăn trượt 1 Chạm)
+Bấm nút **`📸 Ảnh thật`** hoặc **`📄 Tài liệu & 2D`** trên thanh điều khiển, hoặc mở trực tiếp từng trang:
 
 | Tài liệu | Nội dung phục vụ góp ý | Link mở nhanh |
 | :--- | :--- | :--- |
+| **📸 Ảnh thật (8 phối cảnh)** | 4 góc ngoại thất (ban ngày, hoàng hôn, cận cảnh sân, 3/4) + 4 góc nội thất (Phòng khách, Bếp + Ăn, Master, Sân trong) | [Mở trên Web](https://thuanphatt.github.io/nha-2027-3d/docs/phoi-canh-that.html) |
 | **📐 Bản vẽ CAD 2D & Phối cảnh** | Mặt bằng trệt 1:125, mặt đứng, mặt cắt A-A & 3 phối cảnh 3D (gồm chính diện Mặt tiền) | [Mở trên Web](https://thuanphatt.github.io/nha-2027-3d/docs/ban-ve-2d.html) |
 | **⚡ Sơ đồ Điện, Nước & Máy lạnh** | Bảng tải CB/dây, LED mặt tiền & sân trước, 4 vị trí LG, giấu 100% cục nóng & thoát ngưng bẫy U | [Mở trên Web](https://thuanphatt.github.io/nha-2027-3d/docs/dien-nuoc-may-lanh.html) |
 | **🏠 Tóm tắt Công năng & Diện tích** | Bố cục không gian, thông gió tự nhiên & bảng diện tích **PA 1 · Gỗ ấm (`124,89 m²`)** | [Mở trên Web](https://thuanphatt.github.io/nha-2027-3d/docs/dac-ta-thiet-ke.html) |

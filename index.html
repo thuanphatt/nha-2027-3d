@@ -222,12 +222,13 @@
   </div>
   <div class="dd-tabs" role="tablist" aria-label="Chuyển nhanh tài liệu">
     <button class="dd-tab on" data-doc="docs/ban-ve-2d.html" type="button" role="tab">📐 Bản vẽ 2D</button>
+    <button class="dd-tab" data-doc="docs/phoi-canh-that.html" type="button" role="tab">📸 Ảnh thật</button>
     <button class="dd-tab" data-doc="docs/dien-nuoc-may-lanh.html" type="button" role="tab">⚡ Điện &amp; Lạnh</button>
     <button class="dd-tab" data-doc="docs/dac-ta-thiet-ke.html" type="button" role="tab">🏠 Công năng</button>
     <button class="dd-tab" data-doc="docs/checklist-thi-cong.html" type="button" role="tab">✅ Checklist</button>
     <button class="dd-tab" data-doc="docs/vat-lieu-thiet-bi.html" type="button" role="tab">🛠️ Vật liệu</button>
   </div>
-  <div id="dd-note" class="dd-note">Bản xem tham khảo &amp; góp ý kỹ thuật (đã lược bỏ file CAD gốc .DXF/.PDF, địa chỉ và chi tiết an ninh). Chuyển tab phía trên để xem nhanh 5 tài liệu.</div>
+  <div id="dd-note" class="dd-note">Bản xem tham khảo &amp; góp ý kỹ thuật (đã lược bỏ file CAD gốc .DXF/.PDF, địa chỉ và chi tiết an ninh). Chuyển tab phía trên để xem nhanh 6 tài liệu (gồm 8 ảnh phối cảnh chân thật).</div>
   <div class="dd-body">
     <iframe id="docs-frame" title="Tài liệu kỹ thuật Nhà Mới 2027"></iframe>
   </div>
@@ -4057,6 +4058,7 @@
     if (S.desk_spot) addBtn("data-act", "desk", "💻 Góc Desk");
     if (S.mep) addBtn("data-act", "mep", "⚡ Điện & Lạnh");
     addBtn("data-act", "docs", "📄 Tài liệu & 2D");
+    addBtn("data-act", "photos", "📸 Ảnh thật");
     addBtn("data-act", "flip", "🔄 Đổi góc");
     addBtn("data-act", "share", "🔗 Chép link");
 
@@ -4784,6 +4786,13 @@
   var docsBackdrop = document.getElementById("docs-backdrop"), docsClose = document.getElementById("docs-close");
   var docsFrame = document.getElementById("docs-frame"), docsExt = document.getElementById("docs-ext");
   var activeDocSlug = "docs/ban-ve-2d.html";
+  function syncDocButtons(isOpen) {
+    var onPhotos = !!isOpen && activeDocSlug === "docs/phoi-canh-that.html";
+    var barDoc = document.querySelector('#bar button[data-act="docs"]');
+    var barPhotos = document.querySelector('#bar button[data-act="photos"]');
+    if (barDoc) barDoc.classList.toggle("on", !!isOpen && !onPhotos);
+    if (barPhotos) barPhotos.classList.toggle("on", onPhotos);
+  }
   function selectDoc(slug) {
     activeDocSlug = slug || activeDocSlug;
     document.querySelectorAll("#docs-drawer .dd-tab").forEach(function (tb) {
@@ -4794,6 +4803,7 @@
       docsFrame.setAttribute("data-src", activeDocSlug);
       docsFrame.src = activeDocSlug;
     }
+    syncDocButtons(docsDrawer && docsDrawer.classList.contains("open"));
   }
   function setDocsOpen(on, slug) {
     if (!docsDrawer || !docsBackdrop) return;
@@ -4802,8 +4812,7 @@
     docsBackdrop.classList.toggle("open", !!on);
     docsDrawer.setAttribute("aria-hidden", on ? "false" : "true");
     if (docsBtn) docsBtn.setAttribute("aria-expanded", on ? "true" : "false");
-    var barDoc = document.querySelector('#bar button[data-act="docs"]');
-    if (barDoc) barDoc.classList.toggle("on", !!on);
+    syncDocButtons(!!on);
   }
   if (docsDrawer) {
     docsDrawer.addEventListener("click", function (e) {
@@ -4892,6 +4901,9 @@
       }
     } else if (b.dataset.act === "docs") {
       setDocsOpen(!(docsDrawer && docsDrawer.classList.contains("open")));
+    } else if (b.dataset.act === "photos") {
+      var isOpenPhotos = docsDrawer && docsDrawer.classList.contains("open") && activeDocSlug === "docs/phoi-canh-that.html";
+      setDocsOpen(!isOpenPhotos, "docs/phoi-canh-that.html");
     } else if (b.dataset.act === "share") {
       shareCurrentView();
     } else if (b.dataset.act === "flip") {
