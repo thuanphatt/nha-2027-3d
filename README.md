@@ -4,7 +4,7 @@ Trang tương tác giúp **team kỹ thuật & bạn bè** xem xoay 360° trực
 
 | Phương án đã chốt | Phong cách & Đặc trưng nổi bật | Link mở nhanh |
 | :--- | :--- | :--- |
-| **PA 1 · Gỗ ấm (Revision U)** | **Master `16,20 m²` (bàn `1m55` góc Đông-Bắc cách cửa `2,45 m`, lối đi `1,30 m`)**, **Trang điểm `3,31 m²` hốc Đông cách cửa WC `1,35 m`**, **cổng lùa `3,00 m` & kết nối Nhà Ngoại 2 chế độ**, **`Sân sơ chế` sau Bếp + `Kho bếp` (`2,9 m²`)** (`5,75 × 23,70 m` · **`124,89 m²`**) | [Xem Mặt tiền](https://thuanphatt.github.io/nha-2027-3d/#opt-pa1-facade) |
+| **PA 1 · Gỗ ấm (Revision V)** | **Chuẩn tỉ lệ 1:1 mét thực tế** (3 giường `2,10 m`, cửa chính 2 cánh `1,30 × 2,10 m`, hốc tủ lạnh `0,80 × 0,75 m`, 4 xe máy `1,88 m`) · **Master `16,20 m²` (bàn góc Đông-Bắc)** · **Trang điểm `3,31 m²` cách cửa WC `1,35 m`** · **`Kho bếp` (`2,7 m²`)** (`5,75 × 23,70 m` · **`124,89 m²`**) | [Xem Mặt tiền](https://thuanphatt.github.io/nha-2027-3d/#opt-pa1-facade) |
 
 - **Mở thẳng `Mặt tiền & Sân trước` (ban ngày / đèn tối):** [Ban ngày](https://thuanphatt.github.io/nha-2027-3d/#opt-pa1-facade) · [Đèn tối](https://thuanphatt.github.io/nha-2027-3d/#opt-pa1-facade-cozy)
 - **Mở thẳng Nội thất toàn nhà:** https://thuanphatt.github.io/nha-2027-3d/#opt-pa1-level-G
