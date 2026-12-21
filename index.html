@@ -85,7 +85,7 @@
   #tools button[data-tool="cozy"].on { background: #b85d19; color: #fff; }
   #tools button svg { width: 17px; height: 17px; display: block; }
   #dock { position: fixed; left: 50%; bottom: 14px; transform: translateX(-50%); display: flex;
-    flex-direction: column; align-items: center; gap: 7px; width: min(1060px, calc(100vw - 20px)); pointer-events: none; }
+    flex-direction: column; align-items: center; gap: 7px; width: min(1240px, calc(100vw - 20px)); pointer-events: none; }
   #me-legend, #rooms, #bar { pointer-events: auto; }
   #me-legend { display: none; flex-wrap: wrap; justify-content: center; gap: 8px 12px; padding: 5px 10px;
     border-radius: 10px; background: var(--card); border: 1px solid var(--line); max-width: 100%;
@@ -103,10 +103,12 @@
   .rm-chip small { color: var(--muted); font-size: 10.5px; margin-left: 3px; }
   .rm-chip.on { background: var(--accent); color: #fff; border-color: var(--accent); }
   .rm-chip.on small { color: rgba(255,255,255,0.85); }
-  #bar { display: flex; gap: 6px; flex-wrap: wrap; justify-content: center; width: 100%; }
-  #bar button { font: inherit; font-size: 13px; padding: 8px 11px; border-radius: 8px; cursor: pointer;
-    border: 1px solid var(--line); background: var(--card); color: var(--ink); min-width: 78px;
+  #bar { display: flex; gap: 5px; flex-wrap: nowrap; justify-content: center; width: max-content; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; padding: 2px; }
+  #bar::-webkit-scrollbar { display: none; }
+  #bar button { font: inherit; font-size: 12px; font-weight: 500; padding: 6px 9px; border-radius: 8px; cursor: pointer;
+    border: 1px solid var(--line); background: var(--card); color: var(--ink); min-width: 0; white-space: nowrap; flex: 0 0 auto;
     touch-action: manipulation; -webkit-tap-highlight-color: transparent; transition: background 0.15s, color 0.15s; }
+  @media (max-width: 900px) { #bar { justify-content: flex-start; } }
   #bar button .alt { display: block; unicode-bidi: plaintext; font-size: 11px; }
   #bar button.on { background: var(--accent); color: #fff; border-color: var(--accent); }
   body.still #card, body.still #dock, body.still #north, body.still #tools, body.still #docs-backdrop, body.still #docs-drawer, body.still #toast { display: none !important; }
@@ -4053,11 +4055,11 @@
     }
     addBtn("data-mode", "house", "🏠 Toàn cảnh");
     S.levels.slice().reverse().forEach(function (l) { addBtn("data-mode", l.id, "📐 Bên trong", l.alt); });
-    if (ROOMS.length) addBtn("data-act", "rooms", "🚪 Chọn phòng");
+    if (ROOMS.length) addBtn("data-act", "rooms", "🚪 Phòng");
     if (S.exterior_detail) addBtn("data-act", "facade", "✨ Mặt tiền");
-    if (S.desk_spot) addBtn("data-act", "desk", "💻 Góc Desk");
-    if (S.mep) addBtn("data-act", "mep", "⚡ Điện & Lạnh");
-    addBtn("data-act", "docs", "📄 Tài liệu & 2D");
+    if (S.desk_spot) addBtn("data-act", "desk", "💻 Desk");
+    if (S.mep) addBtn("data-act", "mep", "⚡ Điện lạnh");
+    addBtn("data-act", "docs", "📄 Tài liệu");
     addBtn("data-act", "photos", "📸 Ảnh thật");
     addBtn("data-act", "flip", "🔄 Đổi góc");
     addBtn("data-act", "share", "🔗 Chép link");
