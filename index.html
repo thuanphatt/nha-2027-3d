@@ -36,11 +36,11 @@
     border-radius: 999px; font-size: 9.5px; padding: 1.5px 6px; box-shadow: 0 2px 6px rgba(0,0,0,0.2); }
   .lbl.mep-lbl span { color: #bfe8ff; font-size: 9px; }
   #card { position: fixed; top: 12px; left: 12px; background: var(--card); border: 1px solid var(--line);
-    border-radius: 10px; padding: 10px 14px; max-width: min(390px, calc(100vw - 104px)); }
+    border-radius: 10px; padding: 9px 12px; max-width: min(330px, calc(100vw - 88px)); }
   #card.collapsed { padding: 8px 12px; }
   .card-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
   .card-actions { display: flex; align-items: center; gap: 5px; flex: 0 0 auto; }
-  #card h1 { margin: 0; font-size: 16px; }
+  #card h1 { margin: 0; font-size: 15px; }
   #docs-btn { font: inherit; font-size: 11px; font-weight: 600; padding: 2px 9px; border-radius: 6px;
     border: 1px solid var(--accent); background: var(--accent); color: #fff; cursor: pointer;
     touch-action: manipulation; -webkit-tap-highlight-color: transparent; transition: opacity 0.15s; }
@@ -52,7 +52,7 @@
   #card.collapsed .alt, #card.collapsed #style-note, #card.collapsed p { display: none; }
   #card.collapsed #opts { margin-top: 6px; }
   #card.collapsed #floorname { margin-top: 5px; }
-  #card .alt { unicode-bidi: plaintext; font-size: 12.5px; margin-top: 2px; color: var(--muted); }
+  #card .alt { unicode-bidi: plaintext; font-size: 12px; margin-top: 3px; line-height: 1.35; color: var(--muted); }
   #card .alt:empty { display: none; }
   #opts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 5px; margin-top: 7px; }
   #opts:empty { display: none; }
@@ -65,11 +65,10 @@
   .opt-dot { width: 9px; height: 9px; border-radius: 50%; flex: 0 0 auto; border: 1px solid rgba(0,0,0,0.18); }
   .opt-btn.on { background: var(--accent); color: #fff; border-color: var(--accent); }
   .opt-btn.on .opt-dot { border-color: rgba(255,255,255,0.85); }
-  #style-note { margin-top: 5px; font-size: 11.5px; color: #3f4750; line-height: 1.35; }
-  #style-note:empty { display: none; }
+  #style-note { display: none; }
   #card p { margin: 6px 0 0; font-size: 12px; color: var(--muted); line-height: 1.4; }
   .hint-mobile { display: none; }
-  #floorname { margin-top: 6px; font-size: 13px; font-weight: 600; color: var(--accent); }
+  #floorname { margin-top: 4px; font-size: 12.5px; font-weight: 600; color: var(--accent); }
   #north { position: fixed; top: 12px; right: 12px; width: 60px; height: 60px; background: var(--card);
     border: 1px solid var(--line); border-radius: 50%; display: grid; place-items: center; }
   #north svg { width: 42px; height: 42px; }
@@ -178,7 +177,7 @@
   <div class="card-head">
     <h1 id="title"></h1>
     <div class="card-actions">
-      <button id="docs-btn" type="button" aria-expanded="false" aria-controls="docs-drawer" title="Xem nhanh bản vẽ 2D, Điện & Lạnh, Công năng, Checklist (D)">Tài liệu &amp; 2D</button>
+      <button id="docs-btn" type="button" aria-expanded="false" aria-controls="docs-drawer" title="Xem nhanh bản vẽ 2D, Điện & Lạnh, Công năng, Checklist (D)">Tài liệu</button>
       <button id="card-toggle" type="button" aria-expanded="true" title="Thu gọn / mở rộng bảng thông tin">Thu gọn</button>
     </div>
   </div>
@@ -186,8 +185,6 @@
   <div id="opts" aria-label="Chọn phương án thiết kế"></div>
   <div id="style-note"></div>
   <div id="floorname"></div>
-  <p class="hint-desktop">Kéo chuột trái: xoay 360° · Chuột phải/giữa: di chuyển · Lăn chuột: phóng to · <b>Nhấp đúp</b> hoặc <b>bấm tên phòng</b> để soi cận cảnh.</p>
-  <p class="hint-mobile">1 ngón xoay 360° · 2 ngón phóng to/di chuyển · <b>Chạm tên phòng</b> để soi cận cảnh.</p>
 </div>
 <div id="north" title="Hướng Bắc (tạm định — sẽ đo la bàn thực tế)"><svg viewBox="-22 -22 44 44"><g id="needle">
   <polygon points="0,-18 7,6 0,1 -7,6" fill="#1f2328"/><text x="0" y="17" font-size="10"
@@ -4092,8 +4089,9 @@
 
     var p = S.project || {};
     document.getElementById("title").textContent = p.title || "Mô hình 3D";
-    document.getElementById("subtitle").textContent = p.alt_title || p.subtitle || "";
-    document.getElementById("style-note").textContent = p.highlights || "";
+    var rawSub = p.alt_title || p.subtitle || "";
+    document.getElementById("subtitle").textContent = rawSub.split(" — ")[0].trim();
+    document.getElementById("style-note").textContent = "";
     document.title = (p.option_name ? p.option_name + " — " : "") + (p.title || "Mô hình 3D") + " — 3D";
     document.querySelectorAll("#opts .opt-btn").forEach(function (b) {
       b.classList.toggle("on", Number(b.getAttribute("data-opt-idx")) === optIndex);
